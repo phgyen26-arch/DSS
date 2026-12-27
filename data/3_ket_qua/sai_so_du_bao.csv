@@ -1,0 +1,81 @@
+﻿medicine,region,sigma_ratio
+Amlodipine,Africa,0.6374
+Amlodipine,East Asia,0.6907
+Amlodipine,Europe,0.3986
+Amlodipine,Middle East,0.6101
+Amlodipine,North America,0.5148
+Amlodipine,Oceania,0.4767
+Amlodipine,South America,0.4539
+Amlodipine,South Asia,0.6304
+Amoxicillin,Africa,0.6566
+Amoxicillin,East Asia,0.2674
+Amoxicillin,Europe,0.5197
+Amoxicillin,Middle East,0.9389
+Amoxicillin,North America,0.6931
+Amoxicillin,Oceania,0.4284
+Amoxicillin,South America,0.9595
+Amoxicillin,South Asia,0.6119
+Azithromycin,Africa,0.5366
+Azithromycin,East Asia,0.6284
+Azithromycin,Europe,0.5814
+Azithromycin,Middle East,0.5512
+Azithromycin,North America,0.7056
+Azithromycin,Oceania,0.6197
+Azithromycin,South America,0.581
+Azithromycin,South Asia,0.5201
+Cetirizine,Africa,0.5401
+Cetirizine,East Asia,0.2829
+Cetirizine,Europe,0.7583
+Cetirizine,Middle East,0.8189
+Cetirizine,North America,0.868
+Cetirizine,Oceania,0.5818
+Cetirizine,South America,0.7386
+Cetirizine,South Asia,0.9193
+Cough Syrup,Africa,0.8105
+Cough Syrup,East Asia,0.6244
+Cough Syrup,Europe,0.6578
+Cough Syrup,Middle East,0.5455
+Cough Syrup,North America,0.4836
+Cough Syrup,Oceania,0.7106
+Cough Syrup,South America,0.7341
+Cough Syrup,South Asia,0.7754
+Ibuprofen,Africa,0.6645
+Ibuprofen,East Asia,0.5965
+Ibuprofen,Europe,0.465
+Ibuprofen,Middle East,0.7906
+Ibuprofen,North America,0.5949
+Ibuprofen,Oceania,0.663
+Ibuprofen,South America,0.6037
+Ibuprofen,South Asia,0.6528
+Metformin,Africa,0.5397
+Metformin,East Asia,0.78
+Metformin,Europe,0.3875
+Metformin,Middle East,0.2815
+Metformin,North America,0.7985
+Metformin,Oceania,0.6064
+Metformin,South America,0.8864
+Metformin,South Asia,0.4439
+Multivitamin,Africa,0.8956
+Multivitamin,East Asia,0.513
+Multivitamin,Europe,0.8647
+Multivitamin,Middle East,0.7189
+Multivitamin,North America,0.4954
+Multivitamin,Oceania,0.7599
+Multivitamin,South America,0.652
+Multivitamin,South Asia,0.3426
+Paracetamol,Africa,0.5612
+Paracetamol,East Asia,0.4822
+Paracetamol,Europe,0.4526
+Paracetamol,Middle East,0.8107
+Paracetamol,North America,0.4737
+Paracetamol,Oceania,0.4843
+Paracetamol,South America,0.4988
+Paracetamol,South Asia,0.5752
+Vitamin C,Africa,0.4339
+Vitamin C,East Asia,0.5823
+Vitamin C,Europe,0.5022
+Vitamin C,Middle East,0.7314
+Vitamin C,North America,0.5959
+Vitamin C,Oceania,0.5069
+Vitamin C,South America,0.7579
+Vitamin C,South Asia,0.5491

@@ -1,0 +1,961 @@
+﻿month,medicine,region,forecast_daily,days,forecast_units,model,sigma_ratio,safety_stock,reorder_point
+2026-01-01,Amlodipine,Africa,418.25,31,12966,Prophet,0.6374,1160,4088
+2026-02-01,Amlodipine,Africa,453.78,28,12706,Prophet,0.6374,1259,4435
+2026-03-01,Amlodipine,Africa,478.18,31,14824,Prophet,0.6374,1326,4673
+2026-04-01,Amlodipine,Africa,487.99,30,14640,Prophet,0.6374,1354,4770
+2026-05-01,Amlodipine,Africa,451.04,31,13982,Prophet,0.6374,1251,4408
+2026-06-01,Amlodipine,Africa,367.56,30,11027,Prophet,0.6374,1020,3593
+2026-07-01,Amlodipine,Africa,290.74,31,9013,Prophet,0.6374,806,2841
+2026-08-01,Amlodipine,Africa,252.0,31,7812,Prophet,0.6374,699,2463
+2026-09-01,Amlodipine,Africa,245.87,30,7376,Prophet,0.6374,682,2403
+2026-10-01,Amlodipine,Africa,259.3,31,8038,Prophet,0.6374,719,2534
+2026-11-01,Amlodipine,Africa,300.92,30,9028,Prophet,0.6374,835,2941
+2026-12-01,Amlodipine,Africa,362.19,31,11228,Prophet,0.6374,1005,3540
+2026-01-01,Amlodipine,East Asia,431.99,31,13392,Prophet,0.6907,1298,4322
+2026-02-01,Amlodipine,East Asia,504.09,28,14114,Prophet,0.6907,1515,5044
+2026-03-01,Amlodipine,East Asia,518.47,31,16072,Prophet,0.6907,1558,5187
+2026-04-01,Amlodipine,East Asia,469.69,30,14091,Prophet,0.6907,1412,4700
+2026-05-01,Amlodipine,East Asia,418.1,31,12961,Prophet,0.6907,1257,4184
+2026-06-01,Amlodipine,East Asia,386.57,30,11597,Prophet,0.6907,1162,3868
+2026-07-01,Amlodipine,East Asia,335.79,31,10409,Prophet,0.6907,1009,3360
+2026-08-01,Amlodipine,East Asia,258.23,31,8005,Prophet,0.6907,776,2584
+2026-09-01,Amlodipine,East Asia,223.71,30,6711,Prophet,0.6907,672,2238
+2026-10-01,Amlodipine,East Asia,258.77,31,8022,Prophet,0.6907,778,2589
+2026-11-01,Amlodipine,East Asia,315.86,30,9476,Prophet,0.6907,949,3160
+2026-12-01,Amlodipine,East Asia,363.97,31,11283,Prophet,0.6907,1094,3642
+2026-01-01,Amlodipine,Europe,444.59,31,13782,Prophet,0.3986,771,3883
+2026-02-01,Amlodipine,Europe,505.94,28,14166,Prophet,0.3986,878,4420
+2026-03-01,Amlodipine,Europe,526.5,31,16321,Prophet,0.3986,913,4598
+2026-04-01,Amlodipine,Europe,500.1,30,15003,Prophet,0.3986,868,4369
+2026-05-01,Amlodipine,Europe,441.78,31,13695,Prophet,0.3986,766,3858
+2026-06-01,Amlodipine,Europe,367.78,30,11033,Prophet,0.3986,638,3212
+2026-07-01,Amlodipine,Europe,296.23,31,9183,Prophet,0.3986,514,2588
+2026-08-01,Amlodipine,Europe,244.22,31,7571,Prophet,0.3986,424,2134
+2026-09-01,Amlodipine,Europe,236.54,30,7096,Prophet,0.3986,410,2066
+2026-10-01,Amlodipine,Europe,267.59,31,8295,Prophet,0.3986,464,2337
+2026-11-01,Amlodipine,Europe,317.52,30,9526,Prophet,0.3986,551,2774
+2026-12-01,Amlodipine,Europe,374.63,31,11613,Prophet,0.3986,650,3272
+2026-01-01,Amlodipine,Middle East,459.38,31,14241,Prophet,0.6101,1220,4436
+2026-02-01,Amlodipine,Middle East,501.36,28,14038,Prophet,0.6101,1331,4841
+2026-03-01,Amlodipine,Middle East,499.05,31,15471,Prophet,0.6101,1325,4818
+2026-04-01,Amlodipine,Middle East,463.09,30,13893,Prophet,0.6101,1230,4472
+2026-05-01,Amlodipine,Middle East,420.31,31,13029,Prophet,0.6101,1116,4058
+2026-06-01,Amlodipine,Middle East,372.1,30,11163,Prophet,0.6101,988,3593
+2026-07-01,Amlodipine,Middle East,313.62,31,9722,Prophet,0.6101,833,3028
+2026-08-01,Amlodipine,Middle East,258.41,31,8011,Prophet,0.6101,686,2495
+2026-09-01,Amlodipine,Middle East,242.58,30,7277,Prophet,0.6101,644,2342
+2026-10-01,Amlodipine,Middle East,271.61,31,8420,Prophet,0.6101,721,2622
+2026-11-01,Amlodipine,Middle East,327.34,30,9820,Prophet,0.6101,869,3160
+2026-12-01,Amlodipine,Middle East,391.76,31,12145,Prophet,0.6101,1040,3782
+2026-01-01,Amlodipine,North America,442.92,31,13730,Prophet,0.5148,992,4092
+2026-02-01,Amlodipine,North America,454.04,28,12713,Prophet,0.5148,1017,4195
+2026-03-01,Amlodipine,North America,462.81,31,14347,Prophet,0.5148,1037,4277
+2026-04-01,Amlodipine,North America,472.29,30,14169,Prophet,0.5148,1058,4364
+2026-05-01,Amlodipine,North America,436.66,31,13536,Prophet,0.5148,978,4035
+2026-06-01,Amlodipine,North America,356.78,30,10703,Prophet,0.5148,799,3296
+2026-07-01,Amlodipine,North America,296.02,31,9177,Prophet,0.5148,663,2735
+2026-08-01,Amlodipine,North America,269.34,31,8350,Prophet,0.5148,603,2488
+2026-09-01,Amlodipine,North America,247.95,30,7439,Prophet,0.5148,555,2291
+2026-10-01,Amlodipine,North America,241.79,31,7495,Prophet,0.5148,542,2235
+2026-11-01,Amlodipine,North America,294.6,30,8838,Prophet,0.5148,660,2722
+2026-12-01,Amlodipine,North America,383.79,31,11898,Prophet,0.5148,860,3547
+2026-01-01,Amlodipine,Oceania,417.92,31,12955,Prophet,0.4767,867,3792
+2026-02-01,Amlodipine,Oceania,467.19,28,13081,Prophet,0.4767,969,4239
+2026-03-01,Amlodipine,Oceania,505.08,31,15658,Prophet,0.4767,1048,4584
+2026-04-01,Amlodipine,Oceania,509.26,30,15278,Prophet,0.4767,1056,4621
+2026-05-01,Amlodipine,Oceania,466.64,31,14466,Prophet,0.4767,968,4234
+2026-06-01,Amlodipine,Oceania,393.1,30,11793,Prophet,0.4767,816,3568
+2026-07-01,Amlodipine,Oceania,315.56,31,9782,Prophet,0.4767,655,2864
+2026-08-01,Amlodipine,Oceania,251.87,31,7808,Prophet,0.4767,523,2286
+2026-09-01,Amlodipine,Oceania,232.92,30,6988,Prophet,0.4767,483,2113
+2026-10-01,Amlodipine,Oceania,265.98,31,8245,Prophet,0.4767,552,2414
+2026-11-01,Amlodipine,Oceania,325.03,30,9751,Prophet,0.4767,674,2949
+2026-12-01,Amlodipine,Oceania,374.41,31,11607,Prophet,0.4767,777,3398
+2026-01-01,Amlodipine,South America,391.09,31,12124,Prophet,0.4539,773,3511
+2026-02-01,Amlodipine,South America,432.36,28,12106,Prophet,0.4539,854,3881
+2026-03-01,Amlodipine,South America,496.07,31,15378,Prophet,0.4539,980,4452
+2026-04-01,Amlodipine,South America,526.48,30,15794,Prophet,0.4539,1040,4725
+2026-05-01,Amlodipine,South America,461.38,31,14303,Prophet,0.4539,911,4141
+2026-06-01,Amlodipine,South America,352.25,30,10568,Prophet,0.4539,696,3162
+2026-07-01,Amlodipine,South America,289.16,31,8964,Prophet,0.4539,571,2595
+2026-08-01,Amlodipine,South America,268.58,31,8326,Prophet,0.4539,531,2411
+2026-09-01,Amlodipine,South America,255.85,30,7675,Prophet,0.4539,505,2296
+2026-10-01,Amlodipine,South America,264.71,31,8206,Prophet,0.4539,523,2376
+2026-11-01,Amlodipine,South America,314.24,30,9427,Prophet,0.4539,621,2821
+2026-12-01,Amlodipine,South America,364.32,31,11294,Prophet,0.4539,720,3270
+2026-01-01,Amlodipine,South Asia,433.26,31,13431,Prophet,0.6304,1189,4222
+2026-02-01,Amlodipine,South Asia,491.89,28,13773,Prophet,0.6304,1349,4792
+2026-03-01,Amlodipine,South Asia,500.0,31,15500,Prophet,0.6304,1372,4872
+2026-04-01,Amlodipine,South Asia,458.28,30,13748,Prophet,0.6304,1257,4465
+2026-05-01,Amlodipine,South Asia,413.3,31,12812,Prophet,0.6304,1134,4027
+2026-06-01,Amlodipine,South Asia,379.91,30,11397,Prophet,0.6304,1042,3701
+2026-07-01,Amlodipine,South Asia,330.28,31,10239,Prophet,0.6304,906,3218
+2026-08-01,Amlodipine,South Asia,261.69,31,8112,Prophet,0.6304,718,2550
+2026-09-01,Amlodipine,South Asia,230.11,30,6903,Prophet,0.6304,631,2242
+2026-10-01,Amlodipine,South Asia,258.39,31,8010,Prophet,0.6304,709,2518
+2026-11-01,Amlodipine,South Asia,313.28,30,9398,Prophet,0.6304,859,3052
+2026-12-01,Amlodipine,South Asia,367.2,31,11383,Prophet,0.6304,1007,3577
+2026-01-01,Amoxicillin,Africa,437.2,31,13553,Prophet,0.6566,1249,4309
+2026-02-01,Amoxicillin,Africa,471.4,28,13199,Prophet,0.6566,1347,4647
+2026-03-01,Amoxicillin,Africa,493.17,31,15288,Prophet,0.6566,1409,4861
+2026-04-01,Amoxicillin,Africa,494.03,30,14821,Prophet,0.6566,1412,4870
+2026-05-01,Amoxicillin,Africa,446.12,31,13830,Prophet,0.6566,1275,4398
+2026-06-01,Amoxicillin,Africa,361.27,30,10838,Prophet,0.6566,1032,3561
+2026-07-01,Amoxicillin,Africa,290.48,31,9005,Prophet,0.6566,830,2863
+2026-08-01,Amoxicillin,Africa,249.31,31,7729,Prophet,0.6566,712,2457
+2026-09-01,Amoxicillin,Africa,231.7,30,6951,Prophet,0.6566,662,2284
+2026-10-01,Amoxicillin,Africa,243.83,31,7559,Prophet,0.6566,697,2404
+2026-11-01,Amoxicillin,Africa,300.63,30,9019,Prophet,0.6566,859,2963
+2026-12-01,Amoxicillin,Africa,376.91,31,11684,Prophet,0.6566,1077,3715
+2026-01-01,Amoxicillin,East Asia,444.24,31,13771,Prophet,0.2674,517,3627
+2026-02-01,Amoxicillin,East Asia,502.43,28,14068,Prophet,0.2674,585,4102
+2026-03-01,Amoxicillin,East Asia,511.46,31,15855,Prophet,0.2674,595,4175
+2026-04-01,Amoxicillin,East Asia,471.78,30,14153,Prophet,0.2674,549,3851
+2026-05-01,Amoxicillin,East Asia,420.92,31,13049,Prophet,0.2674,490,3436
+2026-06-01,Amoxicillin,East Asia,374.05,30,11221,Prophet,0.2674,435,3053
+2026-07-01,Amoxicillin,East Asia,320.32,31,9930,Prophet,0.2674,373,2615
+2026-08-01,Amoxicillin,East Asia,264.0,31,8184,Prophet,0.2674,307,2155
+2026-09-01,Amoxicillin,East Asia,245.47,30,7364,Prophet,0.2674,286,2004
+2026-10-01,Amoxicillin,East Asia,273.72,31,8485,Prophet,0.2674,319,2235
+2026-11-01,Amoxicillin,East Asia,322.86,30,9686,Prophet,0.2674,376,2636
+2026-12-01,Amoxicillin,East Asia,376.28,31,11665,Prophet,0.2674,438,3072
+2026-01-01,Amoxicillin,Europe,415.57,31,12883,Prophet,0.5197,940,3849
+2026-02-01,Amoxicillin,Europe,478.96,28,13411,Prophet,0.5197,1083,4436
+2026-03-01,Amoxicillin,Europe,503.25,31,15601,Prophet,0.5197,1138,4661
+2026-04-01,Amoxicillin,Europe,484.71,30,14541,Prophet,0.5197,1096,4489
+2026-05-01,Amoxicillin,Europe,434.8,31,13479,Prophet,0.5197,983,4027
+2026-06-01,Amoxicillin,Europe,366.53,30,10996,Prophet,0.5197,829,3395
+2026-07-01,Amoxicillin,Europe,297.78,31,9231,Prophet,0.5197,673,2757
+2026-08-01,Amoxicillin,Europe,245.67,31,7616,Prophet,0.5197,556,2276
+2026-09-01,Amoxicillin,Europe,231.66,30,6950,Prophet,0.5197,524,2146
+2026-10-01,Amoxicillin,Europe,251.1,31,7784,Prophet,0.5197,568,2326
+2026-11-01,Amoxicillin,Europe,290.6,30,8718,Prophet,0.5197,657,2691
+2026-12-01,Amoxicillin,Europe,344.41,31,10677,Prophet,0.5197,779,3190
+2026-01-01,Amoxicillin,Middle East,434.49,31,13469,Prophet,0.9389,1775,4816
+2026-02-01,Amoxicillin,Middle East,517.93,28,14502,Prophet,0.9389,2116,5742
+2026-03-01,Amoxicillin,Middle East,541.19,31,16777,Prophet,0.9389,2211,5999
+2026-04-01,Amoxicillin,Middle East,492.07,30,14762,Prophet,0.9389,2011,5455
+2026-05-01,Amoxicillin,Middle East,427.05,31,13239,Prophet,0.9389,1745,4734
+2026-06-01,Amoxicillin,Middle East,378.33,30,11350,Prophet,0.9389,1546,4194
+2026-07-01,Amoxicillin,Middle East,321.22,31,9958,Prophet,0.9389,1312,3561
+2026-08-01,Amoxicillin,Middle East,249.1,31,7722,Prophet,0.9389,1018,2762
+2026-09-01,Amoxicillin,Middle East,221.0,30,6630,Prophet,0.9389,903,2450
+2026-10-01,Amoxicillin,Middle East,256.09,31,7939,Prophet,0.9389,1046,2839
+2026-11-01,Amoxicillin,Middle East,310.44,30,9313,Prophet,0.9389,1268,3441
+2026-12-01,Amoxicillin,Middle East,359.44,31,11143,Prophet,0.9389,1469,3985
+2026-01-01,Amoxicillin,North America,461.26,31,14299,Prophet,0.6931,1391,4620
+2026-02-01,Amoxicillin,North America,507.17,28,14201,Prophet,0.6931,1530,5080
+2026-03-01,Amoxicillin,North America,509.39,31,15791,Prophet,0.6931,1536,5102
+2026-04-01,Amoxicillin,North America,480.05,30,14401,Prophet,0.6931,1448,4808
+2026-05-01,Amoxicillin,North America,431.0,31,13361,Prophet,0.6931,1300,4317
+2026-06-01,Amoxicillin,North America,364.21,30,10926,Prophet,0.6931,1099,3648
+2026-07-01,Amoxicillin,North America,299.42,31,9282,Prophet,0.6931,903,2999
+2026-08-01,Amoxicillin,North America,256.7,31,7958,Prophet,0.6931,774,2571
+2026-09-01,Amoxicillin,North America,247.81,30,7434,Prophet,0.6931,747,2482
+2026-10-01,Amoxicillin,North America,265.84,31,8241,Prophet,0.6931,802,2663
+2026-11-01,Amoxicillin,North America,311.79,30,9354,Prophet,0.6931,940,3123
+2026-12-01,Amoxicillin,North America,382.78,31,11866,Prophet,0.6931,1155,3834
+2026-01-01,Amoxicillin,Oceania,449.27,31,13927,Prophet,0.4284,838,3983
+2026-02-01,Amoxicillin,Oceania,512.23,28,14342,Prophet,0.4284,955,4541
+2026-03-01,Amoxicillin,Oceania,527.49,31,16352,Prophet,0.4284,983,4675
+2026-04-01,Amoxicillin,Oceania,494.03,30,14821,Prophet,0.4284,921,4379
+2026-05-01,Amoxicillin,Oceania,435.85,31,13511,Prophet,0.4284,813,3864
+2026-06-01,Amoxicillin,Oceania,370.17,30,11105,Prophet,0.4284,690,3281
+2026-07-01,Amoxicillin,Oceania,305.63,31,9474,Prophet,0.4284,570,2709
+2026-08-01,Amoxicillin,Oceania,250.53,31,7767,Prophet,0.4284,467,2221
+2026-09-01,Amoxicillin,Oceania,231.45,30,6943,Prophet,0.4284,432,2052
+2026-10-01,Amoxicillin,Oceania,253.94,31,7872,Prophet,0.4284,473,2251
+2026-11-01,Amoxicillin,Oceania,304.93,30,9148,Prophet,0.4284,568,2703
+2026-12-01,Amoxicillin,Oceania,370.56,31,11488,Prophet,0.4284,691,3285
+2026-01-01,Amoxicillin,South America,447.36,31,13868,Prophet,0.9595,1868,5000
+2026-02-01,Amoxicillin,South America,494.24,28,13839,Prophet,0.9595,2064,5524
+2026-03-01,Amoxicillin,South America,491.62,31,15240,Prophet,0.9595,2053,5494
+2026-04-01,Amoxicillin,South America,463.9,30,13917,Prophet,0.9595,1937,5184
+2026-05-01,Amoxicillin,South America,428.81,31,13293,Prophet,0.9595,1791,4793
+2026-06-01,Amoxicillin,South America,375.2,30,11256,Prophet,0.9595,1567,4193
+2026-07-01,Amoxicillin,South America,312.29,31,9681,Prophet,0.9595,1304,3490
+2026-08-01,Amoxicillin,South America,267.64,31,8297,Prophet,0.9595,1118,2991
+2026-09-01,Amoxicillin,South America,257.78,30,7733,Prophet,0.9595,1076,2880
+2026-10-01,Amoxicillin,South America,268.49,31,8323,Prophet,0.9595,1121,3000
+2026-11-01,Amoxicillin,South America,300.53,30,9016,Prophet,0.9595,1255,3359
+2026-12-01,Amoxicillin,South America,365.02,31,11316,Prophet,0.9595,1524,4079
+2026-01-01,Amoxicillin,South Asia,463.18,31,14359,Prophet,0.6119,1233,4475
+2026-02-01,Amoxicillin,South Asia,499.23,28,13978,Prophet,0.6119,1329,4824
+2026-03-01,Amoxicillin,South Asia,496.4,31,15388,Prophet,0.6119,1322,4797
+2026-04-01,Amoxicillin,South Asia,477.08,30,14312,Prophet,0.6119,1270,4610
+2026-05-01,Amoxicillin,South Asia,450.64,31,13970,Prophet,0.6119,1200,4354
+2026-06-01,Amoxicillin,South Asia,396.05,30,11882,Prophet,0.6119,1055,3827
+2026-07-01,Amoxicillin,South Asia,318.28,31,9867,Prophet,0.6119,848,3076
+2026-08-01,Amoxicillin,South Asia,255.03,31,7906,Prophet,0.6119,679,2464
+2026-09-01,Amoxicillin,South Asia,243.31,30,7299,Prophet,0.6119,648,2351
+2026-10-01,Amoxicillin,South Asia,272.38,31,8444,Prophet,0.6119,725,2632
+2026-11-01,Amoxicillin,South Asia,325.17,30,9755,Prophet,0.6119,866,3142
+2026-12-01,Amoxicillin,South Asia,392.89,31,12179,Prophet,0.6119,1046,3796
+2026-01-01,Azithromycin,Africa,433.8,31,13448,Prophet,0.5366,1013,4050
+2026-02-01,Azithromycin,Africa,510.61,28,14297,Prophet,0.5366,1192,4766
+2026-03-01,Azithromycin,Africa,499.79,31,15494,Prophet,0.5366,1167,4666
+2026-04-01,Azithromycin,Africa,441.18,30,13235,Prophet,0.5366,1030,4118
+2026-05-01,Azithromycin,Africa,420.8,31,13045,Prophet,0.5366,983,3929
+2026-06-01,Azithromycin,Africa,412.13,30,12364,Prophet,0.5366,962,3847
+2026-07-01,Azithromycin,Africa,344.75,31,10687,Prophet,0.5366,805,3218
+2026-08-01,Azithromycin,Africa,253.42,31,7856,Prophet,0.5366,592,2366
+2026-09-01,Azithromycin,Africa,234.96,30,7049,Prophet,0.5366,549,2194
+2026-10-01,Azithromycin,Africa,274.46,31,8508,Prophet,0.5366,641,2562
+2026-11-01,Azithromycin,Africa,306.02,30,9181,Prophet,0.5366,715,2857
+2026-12-01,Azithromycin,Africa,343.89,31,10660,Prophet,0.5366,803,3210
+2026-01-01,Azithromycin,East Asia,463.06,31,14355,Prophet,0.6284,1266,4507
+2026-02-01,Azithromycin,East Asia,507.07,28,14198,Prophet,0.6284,1387,4936
+2026-03-01,Azithromycin,East Asia,510.62,31,15829,Prophet,0.6284,1396,4970
+2026-04-01,Azithromycin,East Asia,487.98,30,14639,Prophet,0.6284,1334,4750
+2026-05-01,Azithromycin,East Asia,445.92,31,13824,Prophet,0.6284,1219,4340
+2026-06-01,Azithromycin,East Asia,379.26,30,11378,Prophet,0.6284,1037,3692
+2026-07-01,Azithromycin,East Asia,305.93,31,9484,Prophet,0.6284,837,2979
+2026-08-01,Azithromycin,East Asia,251.75,31,7804,Prophet,0.6284,688,2450
+2026-09-01,Azithromycin,East Asia,236.97,30,7109,Prophet,0.6284,648,2307
+2026-10-01,Azithromycin,East Asia,257.05,31,7969,Prophet,0.6284,703,2502
+2026-11-01,Azithromycin,East Asia,309.25,30,9278,Prophet,0.6284,846,3011
+2026-12-01,Azithromycin,East Asia,384.6,31,11923,Prophet,0.6284,1052,3744
+2026-01-01,Azithromycin,Europe,422.06,31,13084,Prophet,0.5814,1068,4022
+2026-02-01,Azithromycin,Europe,470.81,28,13183,Prophet,0.5814,1191,4487
+2026-03-01,Azithromycin,Europe,496.9,31,15404,Prophet,0.5814,1257,4735
+2026-04-01,Azithromycin,Europe,486.5,30,14595,Prophet,0.5814,1231,4636
+2026-05-01,Azithromycin,Europe,453.02,31,14044,Prophet,0.5814,1146,4317
+2026-06-01,Azithromycin,Europe,403.56,30,12107,Prophet,0.5814,1021,3846
+2026-07-01,Azithromycin,Europe,329.02,31,10200,Prophet,0.5814,832,3135
+2026-08-01,Azithromycin,Europe,246.27,31,7634,Prophet,0.5814,623,2347
+2026-09-01,Azithromycin,Europe,220.54,30,6616,Prophet,0.5814,558,2102
+2026-10-01,Azithromycin,Europe,267.25,31,8285,Prophet,0.5814,676,2547
+2026-11-01,Azithromycin,Europe,335.58,30,10068,Prophet,0.5814,849,3198
+2026-12-01,Azithromycin,Europe,380.71,31,11802,Prophet,0.5814,963,3628
+2026-01-01,Azithromycin,Middle East,413.35,31,12814,Prophet,0.5512,992,3885
+2026-02-01,Azithromycin,Middle East,464.81,28,13015,Prophet,0.5512,1115,4369
+2026-03-01,Azithromycin,Middle East,490.13,31,15194,Prophet,0.5512,1176,4607
+2026-04-01,Azithromycin,Middle East,473.69,30,14211,Prophet,0.5512,1136,4452
+2026-05-01,Azithromycin,Middle East,420.39,31,13032,Prophet,0.5512,1008,3951
+2026-06-01,Azithromycin,Middle East,351.45,30,10543,Prophet,0.5512,843,3303
+2026-07-01,Azithromycin,Middle East,290.88,31,9017,Prophet,0.5512,698,2734
+2026-08-01,Azithromycin,Middle East,251.02,31,7782,Prophet,0.5512,602,2359
+2026-09-01,Azithromycin,Middle East,248.33,30,7450,Prophet,0.5512,596,2334
+2026-10-01,Azithromycin,Middle East,277.97,31,8617,Prophet,0.5512,667,2613
+2026-11-01,Azithromycin,Middle East,321.16,30,9635,Prophet,0.5512,770,3018
+2026-12-01,Azithromycin,Middle East,363.43,31,11266,Prophet,0.5512,872,3416
+2026-01-01,Azithromycin,North America,450.19,31,13956,Prophet,0.7056,1382,4533
+2026-02-01,Azithromycin,North America,511.79,28,14330,Prophet,0.7056,1572,5155
+2026-03-01,Azithromycin,North America,542.01,31,16802,Prophet,0.7056,1664,5458
+2026-04-01,Azithromycin,North America,523.75,30,15712,Prophet,0.7056,1608,5274
+2026-05-01,Azithromycin,North America,450.73,31,13973,Prophet,0.7056,1384,4539
+2026-06-01,Azithromycin,North America,354.93,30,10648,Prophet,0.7056,1090,3575
+2026-07-01,Azithromycin,North America,287.49,31,8912,Prophet,0.7056,883,2895
+2026-08-01,Azithromycin,North America,257.08,31,7969,Prophet,0.7056,789,2589
+2026-09-01,Azithromycin,North America,252.6,30,7578,Prophet,0.7056,776,2544
+2026-10-01,Azithromycin,North America,268.5,31,8324,Prophet,0.7056,824,2704
+2026-11-01,Azithromycin,North America,312.61,30,9378,Prophet,0.7056,960,3148
+2026-12-01,Azithromycin,North America,377.32,31,11697,Prophet,0.7056,1159,3800
+2026-01-01,Azithromycin,Oceania,465.69,31,14436,Prophet,0.6197,1256,4516
+2026-02-01,Azithromycin,Oceania,475.75,28,13321,Prophet,0.6197,1283,4613
+2026-03-01,Azithromycin,Oceania,483.22,31,14980,Prophet,0.6197,1303,4686
+2026-04-01,Azithromycin,Oceania,485.6,30,14568,Prophet,0.6197,1310,4709
+2026-05-01,Azithromycin,Oceania,450.32,31,13960,Prophet,0.6197,1214,4366
+2026-06-01,Azithromycin,Oceania,384.56,30,11537,Prophet,0.6197,1037,3729
+2026-07-01,Azithromycin,Oceania,328.02,31,10169,Prophet,0.6197,885,3181
+2026-08-01,Azithromycin,Oceania,279.83,31,8675,Prophet,0.6197,755,2714
+2026-09-01,Azithromycin,Oceania,236.87,30,7106,Prophet,0.6197,639,2297
+2026-10-01,Azithromycin,Oceania,237.73,31,7370,Prophet,0.6197,641,2305
+2026-11-01,Azithromycin,Oceania,312.85,30,9386,Prophet,0.6197,844,3034
+2026-12-01,Azithromycin,Oceania,410.45,31,12724,Prophet,0.6197,1107,3980
+2026-01-01,Azithromycin,South America,438.71,31,13600,Prophet,0.581,1109,4180
+2026-02-01,Azithromycin,South America,466.48,28,13061,Prophet,0.581,1179,4444
+2026-03-01,Azithromycin,South America,474.01,31,14694,Prophet,0.581,1199,4517
+2026-04-01,Azithromycin,South America,486.71,30,14601,Prophet,0.581,1231,4638
+2026-05-01,Azithromycin,South America,459.25,31,14237,Prophet,0.581,1161,4376
+2026-06-01,Azithromycin,South America,365.57,30,10967,Prophet,0.581,924,3483
+2026-07-01,Azithromycin,South America,282.37,31,8754,Prophet,0.581,714,2691
+2026-08-01,Azithromycin,South America,268.09,31,8311,Prophet,0.581,678,2555
+2026-09-01,Azithromycin,South America,284.13,30,8524,Prophet,0.581,718,2707
+2026-10-01,Azithromycin,South America,280.07,31,8682,Prophet,0.581,708,2668
+2026-11-01,Azithromycin,South America,294.2,30,8826,Prophet,0.581,744,2803
+2026-12-01,Azithromycin,South America,362.31,31,11232,Prophet,0.581,916,3452
+2026-01-01,Azithromycin,South Asia,422.62,31,13101,Prophet,0.5201,957,3915
+2026-02-01,Azithromycin,South Asia,479.8,28,13434,Prophet,0.5201,1086,4445
+2026-03-01,Azithromycin,South Asia,521.59,31,16169,Prophet,0.5201,1181,4832
+2026-04-01,Azithromycin,South Asia,524.01,30,15720,Prophet,0.5201,1186,4854
+2026-05-01,Azithromycin,South Asia,468.06,31,14510,Prophet,0.5201,1059,4335
+2026-06-01,Azithromycin,South Asia,383.47,30,11504,Prophet,0.5201,868,3552
+2026-07-01,Azithromycin,South Asia,316.52,31,9812,Prophet,0.5201,716,2932
+2026-08-01,Azithromycin,South Asia,271.78,31,8425,Prophet,0.5201,615,2517
+2026-09-01,Azithromycin,South Asia,248.04,30,7441,Prophet,0.5201,561,2297
+2026-10-01,Azithromycin,South Asia,256.45,31,7950,Prophet,0.5201,580,2375
+2026-11-01,Azithromycin,South Asia,302.65,30,9079,Prophet,0.5201,685,2804
+2026-12-01,Azithromycin,South Asia,363.01,31,11253,Prophet,0.5201,822,3363
+2026-01-01,Cetirizine,Africa,442.31,31,13712,Prophet,0.5401,1040,4136
+2026-02-01,Cetirizine,Africa,513.4,28,14375,Prophet,0.5401,1207,4801
+2026-03-01,Cetirizine,Africa,533.27,31,16531,Prophet,0.5401,1253,4986
+2026-04-01,Cetirizine,Africa,487.16,30,14615,Prophet,0.5401,1145,4555
+2026-05-01,Cetirizine,Africa,415.03,31,12866,Prophet,0.5401,976,3881
+2026-06-01,Cetirizine,Africa,356.4,30,10692,Prophet,0.5401,838,3333
+2026-07-01,Cetirizine,Africa,309.98,31,9609,Prophet,0.5401,729,2899
+2026-08-01,Cetirizine,Africa,261.39,31,8103,Prophet,0.5401,614,2444
+2026-09-01,Cetirizine,Africa,238.07,30,7142,Prophet,0.5401,560,2226
+2026-10-01,Cetirizine,Africa,260.37,31,8072,Prophet,0.5401,612,2435
+2026-11-01,Cetirizine,Africa,311.3,30,9339,Prophet,0.5401,732,2911
+2026-12-01,Cetirizine,Africa,368.82,31,11434,Prophet,0.5401,867,3449
+2026-01-01,Cetirizine,East Asia,440.9,31,13668,Prophet,0.2829,543,3629
+2026-02-01,Cetirizine,East Asia,508.4,28,14235,Prophet,0.2829,626,4185
+2026-03-01,Cetirizine,East Asia,514.08,31,15937,Prophet,0.2829,633,4232
+2026-04-01,Cetirizine,East Asia,452.01,30,13560,Prophet,0.2829,556,3720
+2026-05-01,Cetirizine,East Asia,393.97,31,12213,Prophet,0.2829,485,3243
+2026-06-01,Cetirizine,East Asia,368.94,30,11068,Prophet,0.2829,454,3037
+2026-07-01,Cetirizine,East Asia,328.66,31,10188,Prophet,0.2829,405,2706
+2026-08-01,Cetirizine,East Asia,255.21,31,7912,Prophet,0.2829,314,2100
+2026-09-01,Cetirizine,East Asia,220.77,30,6623,Prophet,0.2829,272,1817
+2026-10-01,Cetirizine,East Asia,259.98,31,8059,Prophet,0.2829,320,2140
+2026-11-01,Cetirizine,East Asia,323.91,30,9717,Prophet,0.2829,399,2666
+2026-12-01,Cetirizine,East Asia,374.67,31,11615,Prophet,0.2829,461,3084
+2026-01-01,Cetirizine,Europe,445.64,31,13815,Prophet,0.7583,1471,4590
+2026-02-01,Cetirizine,Europe,468.02,28,13105,Prophet,0.7583,1544,4820
+2026-03-01,Cetirizine,Europe,464.52,31,14400,Prophet,0.7583,1533,4785
+2026-04-01,Cetirizine,Europe,469.76,30,14093,Prophet,0.7583,1550,4838
+2026-05-01,Cetirizine,Europe,455.99,31,14136,Prophet,0.7583,1505,4697
+2026-06-01,Cetirizine,Europe,383.74,30,11512,Prophet,0.7583,1266,3952
+2026-07-01,Cetirizine,Europe,298.28,31,9247,Prophet,0.7583,984,3072
+2026-08-01,Cetirizine,Europe,260.93,31,8089,Prophet,0.7583,861,2688
+2026-09-01,Cetirizine,Europe,267.3,30,8019,Prophet,0.7583,882,2753
+2026-10-01,Cetirizine,Europe,276.54,31,8573,Prophet,0.7583,913,2849
+2026-11-01,Cetirizine,Europe,304.36,30,9131,Prophet,0.7583,1004,3135
+2026-12-01,Cetirizine,Europe,372.91,31,11560,Prophet,0.7583,1231,3841
+2026-01-01,Cetirizine,Middle East,442.53,31,13718,Prophet,0.8189,1577,4675
+2026-02-01,Cetirizine,Middle East,484.44,28,13564,Prophet,0.8189,1726,5117
+2026-03-01,Cetirizine,Middle East,492.01,31,15252,Prophet,0.8189,1753,5197
+2026-04-01,Cetirizine,Middle East,492.8,30,14784,Prophet,0.8189,1756,5206
+2026-05-01,Cetirizine,Middle East,468.82,31,14533,Prophet,0.8189,1671,4953
+2026-06-01,Cetirizine,Middle East,387.95,30,11638,Prophet,0.8189,1383,4099
+2026-07-01,Cetirizine,Middle East,294.23,31,9121,Prophet,0.8189,1049,3109
+2026-08-01,Cetirizine,Middle East,253.62,31,7862,Prophet,0.8189,904,2679
+2026-09-01,Cetirizine,Middle East,269.18,30,8076,Prophet,0.8189,959,2843
+2026-10-01,Cetirizine,Middle East,288.08,31,8930,Prophet,0.8189,1027,3044
+2026-11-01,Cetirizine,Middle East,310.04,30,9301,Prophet,0.8189,1105,3275
+2026-12-01,Cetirizine,Middle East,366.13,31,11350,Prophet,0.8189,1305,3868
+2026-01-01,Cetirizine,North America,435.18,31,13491,Prophet,0.868,1644,4690
+2026-02-01,Cetirizine,North America,473.35,28,13254,Prophet,0.868,1788,5101
+2026-03-01,Cetirizine,North America,490.28,31,15199,Prophet,0.868,1852,5284
+2026-04-01,Cetirizine,North America,471.7,30,14151,Prophet,0.868,1782,5084
+2026-05-01,Cetirizine,North America,416.13,31,12900,Prophet,0.868,1572,4485
+2026-06-01,Cetirizine,North America,348.43,30,10453,Prophet,0.868,1316,3755
+2026-07-01,Cetirizine,North America,297.39,31,9219,Prophet,0.868,1123,3205
+2026-08-01,Cetirizine,North America,262.69,31,8143,Prophet,0.868,992,2831
+2026-09-01,Cetirizine,North America,249.17,30,7475,Prophet,0.868,941,2685
+2026-10-01,Cetirizine,North America,269.22,31,8346,Prophet,0.868,1017,2902
+2026-11-01,Cetirizine,North America,323.05,30,9692,Prophet,0.868,1220,3481
+2026-12-01,Cetirizine,North America,383.47,31,11887,Prophet,0.868,1449,4133
+2026-01-01,Cetirizine,Oceania,426.08,31,13209,Prophet,0.5818,1079,4062
+2026-02-01,Cetirizine,Oceania,471.02,28,13189,Prophet,0.5818,1193,4490
+2026-03-01,Cetirizine,Oceania,481.27,31,14919,Prophet,0.5818,1219,4588
+2026-04-01,Cetirizine,Oceania,459.14,30,13774,Prophet,0.5818,1163,4377
+2026-05-01,Cetirizine,Oceania,420.59,31,13038,Prophet,0.5818,1065,4009
+2026-06-01,Cetirizine,Oceania,371.51,30,11145,Prophet,0.5818,941,3542
+2026-07-01,Cetirizine,Oceania,316.05,31,9798,Prophet,0.5818,800,3012
+2026-08-01,Cetirizine,Oceania,267.12,31,8281,Prophet,0.5818,676,2546
+2026-09-01,Cetirizine,Oceania,252.13,30,7564,Prophet,0.5818,638,2403
+2026-10-01,Cetirizine,Oceania,273.6,31,8482,Prophet,0.5818,693,2608
+2026-11-01,Cetirizine,Oceania,316.41,30,9492,Prophet,0.5818,801,3016
+2026-12-01,Cetirizine,Oceania,367.53,31,11393,Prophet,0.5818,931,3504
+2026-01-01,Cetirizine,South America,464.92,31,14413,Prophet,0.7386,1494,4748
+2026-02-01,Cetirizine,South America,518.56,28,14520,Prophet,0.7386,1667,5297
+2026-03-01,Cetirizine,South America,516.46,31,16010,Prophet,0.7386,1660,5275
+2026-04-01,Cetirizine,South America,464.26,30,13928,Prophet,0.7386,1492,4742
+2026-05-01,Cetirizine,South America,407.9,31,12645,Prophet,0.7386,1311,4166
+2026-06-01,Cetirizine,South America,363.22,30,10897,Prophet,0.7386,1167,3710
+2026-07-01,Cetirizine,South America,311.41,31,9654,Prophet,0.7386,1001,3181
+2026-08-01,Cetirizine,South America,249.05,31,7720,Prophet,0.7386,801,2544
+2026-09-01,Cetirizine,South America,221.6,30,6648,Prophet,0.7386,712,2263
+2026-10-01,Cetirizine,South America,251.43,31,7794,Prophet,0.7386,808,2568
+2026-11-01,Cetirizine,South America,316.42,30,9493,Prophet,0.7386,1017,3232
+2026-12-01,Cetirizine,South America,388.09,31,12031,Prophet,0.7386,1247,3964
+2026-01-01,Cetirizine,South Asia,457.36,31,14178,Prophet,0.9193,1830,5032
+2026-02-01,Cetirizine,South Asia,476.89,28,13353,Prophet,0.9193,1908,5246
+2026-03-01,Cetirizine,South Asia,465.12,31,14419,Prophet,0.9193,1861,5117
+2026-04-01,Cetirizine,South Asia,456.54,30,13696,Prophet,0.9193,1826,5022
+2026-05-01,Cetirizine,South Asia,450.96,31,13980,Prophet,0.9193,1804,4961
+2026-06-01,Cetirizine,South Asia,407.48,30,12224,Prophet,0.9193,1630,4482
+2026-07-01,Cetirizine,South Asia,325.96,31,10105,Prophet,0.9193,1304,3586
+2026-08-01,Cetirizine,South Asia,254.36,31,7885,Prophet,0.9193,1018,2799
+2026-09-01,Cetirizine,South Asia,236.66,30,7100,Prophet,0.9193,947,2604
+2026-10-01,Cetirizine,South Asia,263.46,31,8167,Prophet,0.9193,1054,2898
+2026-11-01,Cetirizine,South Asia,319.53,30,9586,Prophet,0.9193,1278,3515
+2026-12-01,Cetirizine,South Asia,392.15,31,12157,Prophet,0.9193,1569,4314
+2026-01-01,Cough Syrup,Africa,432.61,31,13411,Prophet,0.8105,1526,4554
+2026-02-01,Cough Syrup,Africa,470.39,28,13171,Prophet,0.8105,1659,4952
+2026-03-01,Cough Syrup,Africa,490.65,31,15210,Prophet,0.8105,1731,5166
+2026-04-01,Cough Syrup,Africa,484.52,30,14535,Prophet,0.8105,1709,5101
+2026-05-01,Cough Syrup,Africa,440.61,31,13659,Prophet,0.8105,1554,4638
+2026-06-01,Cough Syrup,Africa,368.96,30,11069,Prophet,0.8105,1301,3884
+2026-07-01,Cough Syrup,Africa,300.54,31,9317,Prophet,0.8105,1060,3164
+2026-08-01,Cough Syrup,Africa,252.16,31,7817,Prophet,0.8105,889,2654
+2026-09-01,Cough Syrup,Africa,238.3,30,7149,Prophet,0.8105,841,2509
+2026-10-01,Cough Syrup,Africa,262.83,31,8148,Prophet,0.8105,927,2767
+2026-11-01,Cough Syrup,Africa,318.74,30,9562,Prophet,0.8105,1124,3355
+2026-12-01,Cough Syrup,Africa,380.12,31,11784,Prophet,0.8105,1341,4002
+2026-01-01,Cough Syrup,East Asia,469.02,31,14540,Prophet,0.6244,1274,4557
+2026-02-01,Cough Syrup,East Asia,509.19,28,14257,Prophet,0.6244,1384,4948
+2026-03-01,Cough Syrup,East Asia,509.94,31,15808,Prophet,0.6244,1386,4956
+2026-04-01,Cough Syrup,East Asia,479.83,30,14395,Prophet,0.6244,1304,4663
+2026-05-01,Cough Syrup,East Asia,429.79,31,13323,Prophet,0.6244,1168,4177
+2026-06-01,Cough Syrup,East Asia,370.55,30,11117,Prophet,0.6244,1007,3601
+2026-07-01,Cough Syrup,East Asia,319.03,31,9890,Prophet,0.6244,867,3100
+2026-08-01,Cough Syrup,East Asia,276.97,31,8586,Prophet,0.6244,753,2692
+2026-09-01,Cough Syrup,East Asia,250.94,30,7528,Prophet,0.6244,682,2439
+2026-10-01,Cough Syrup,East Asia,256.82,31,7961,Prophet,0.6244,698,2496
+2026-11-01,Cough Syrup,East Asia,309.24,30,9277,Prophet,0.6244,840,3005
+2026-12-01,Cough Syrup,East Asia,390.93,31,12119,Prophet,0.6244,1062,3799
+2026-01-01,Cough Syrup,Europe,470.4,31,14582,Prophet,0.6578,1347,4640
+2026-02-01,Cough Syrup,Europe,540.89,28,15145,Prophet,0.6578,1548,5334
+2026-03-01,Cough Syrup,Europe,527.39,31,16349,Prophet,0.6578,1510,5202
+2026-04-01,Cough Syrup,Europe,458.77,30,13763,Prophet,0.6578,1313,4524
+2026-05-01,Cough Syrup,Europe,401.89,31,12459,Prophet,0.6578,1150,3963
+2026-06-01,Cough Syrup,Europe,356.87,30,10706,Prophet,0.6578,1022,3520
+2026-07-01,Cough Syrup,Europe,299.75,31,9292,Prophet,0.6578,858,2956
+2026-08-01,Cough Syrup,Europe,247.94,31,7686,Prophet,0.6578,710,2446
+2026-09-01,Cough Syrup,Europe,242.56,30,7277,Prophet,0.6578,694,2392
+2026-10-01,Cough Syrup,Europe,269.49,31,8354,Prophet,0.6578,771,2657
+2026-11-01,Cough Syrup,Europe,305.99,30,9180,Prophet,0.6578,876,3018
+2026-12-01,Cough Syrup,Europe,368.87,31,11435,Prophet,0.6578,1056,3638
+2026-01-01,Cough Syrup,Middle East,440.17,31,13645,Prophet,0.5455,1045,4126
+2026-02-01,Cough Syrup,Middle East,486.59,28,13625,Prophet,0.5455,1155,4561
+2026-03-01,Cough Syrup,Middle East,517.07,31,16029,Prophet,0.5455,1227,4846
+2026-04-01,Cough Syrup,Middle East,513.71,30,15411,Prophet,0.5455,1220,4816
+2026-05-01,Cough Syrup,Middle East,455.23,31,14112,Prophet,0.5455,1081,4268
+2026-06-01,Cough Syrup,Middle East,368.34,30,11050,Prophet,0.5455,874,3452
+2026-07-01,Cough Syrup,Middle East,303.72,31,9415,Prophet,0.5455,721,2847
+2026-08-01,Cough Syrup,Middle East,265.17,31,8220,Prophet,0.5455,629,2485
+2026-09-01,Cough Syrup,Middle East,243.6,30,7308,Prophet,0.5455,578,2283
+2026-10-01,Cough Syrup,Middle East,251.54,31,7798,Prophet,0.5455,597,2358
+2026-11-01,Cough Syrup,Middle East,304.62,30,9139,Prophet,0.5455,723,2855
+2026-12-01,Cough Syrup,Middle East,377.18,31,11692,Prophet,0.5455,895,3535
+2026-01-01,Cough Syrup,North America,436.11,31,13519,Prophet,0.4836,918,3971
+2026-02-01,Cough Syrup,North America,463.55,28,12980,Prophet,0.4836,976,4221
+2026-03-01,Cough Syrup,North America,460.18,31,14265,Prophet,0.4836,968,4189
+2026-04-01,Cough Syrup,North America,449.61,30,13488,Prophet,0.4836,946,4093
+2026-05-01,Cough Syrup,North America,432.54,31,13409,Prophet,0.4836,910,3938
+2026-06-01,Cough Syrup,North America,380.97,30,11429,Prophet,0.4836,802,3469
+2026-07-01,Cough Syrup,North America,302.6,31,9381,Prophet,0.4836,637,2755
+2026-08-01,Cough Syrup,North America,241.1,31,7474,Prophet,0.4836,507,2195
+2026-09-01,Cough Syrup,North America,232.57,30,6977,Prophet,0.4836,489,2117
+2026-10-01,Cough Syrup,North America,262.2,31,8128,Prophet,0.4836,552,2387
+2026-11-01,Cough Syrup,North America,312.38,30,9371,Prophet,0.4836,657,2844
+2026-12-01,Cough Syrup,North America,374.83,31,11620,Prophet,0.4836,789,3413
+2026-01-01,Cough Syrup,Oceania,456.08,31,14139,Prophet,0.7106,1410,4603
+2026-02-01,Cough Syrup,Oceania,517.25,28,14483,Prophet,0.7106,1600,5221
+2026-03-01,Cough Syrup,Oceania,510.46,31,15824,Prophet,0.7106,1579,5152
+2026-04-01,Cough Syrup,Oceania,476.4,30,14292,Prophet,0.7106,1473,4808
+2026-05-01,Cough Syrup,Oceania,448.88,31,13915,Prophet,0.7106,1388,4530
+2026-06-01,Cough Syrup,Oceania,392.65,30,11779,Prophet,0.7106,1214,3963
+2026-07-01,Cough Syrup,Oceania,301.84,31,9357,Prophet,0.7106,933,3046
+2026-08-01,Cough Syrup,Oceania,237.6,31,7366,Prophet,0.7106,735,2398
+2026-09-01,Cough Syrup,Oceania,245.97,30,7379,Prophet,0.7106,761,2483
+2026-10-01,Cough Syrup,Oceania,280.09,31,8683,Prophet,0.7106,866,2827
+2026-11-01,Cough Syrup,Oceania,308.35,30,9251,Prophet,0.7106,954,3112
+2026-12-01,Cough Syrup,Oceania,362.53,31,11238,Prophet,0.7106,1121,3659
+2026-01-01,Cough Syrup,South America,436.81,31,13541,Prophet,0.7341,1395,4453
+2026-02-01,Cough Syrup,South America,502.01,28,14056,Prophet,0.7341,1604,5118
+2026-03-01,Cough Syrup,South America,511.9,31,15869,Prophet,0.7341,1635,5218
+2026-04-01,Cough Syrup,South America,473.53,30,14206,Prophet,0.7341,1513,4828
+2026-05-01,Cough Syrup,South America,420.97,31,13050,Prophet,0.7341,1345,4292
+2026-06-01,Cough Syrup,South America,364.88,30,10946,Prophet,0.7341,1166,3720
+2026-07-01,Cough Syrup,South America,303.89,31,9420,Prophet,0.7341,971,3098
+2026-08-01,Cough Syrup,South America,250.28,31,7759,Prophet,0.7341,800,2552
+2026-09-01,Cough Syrup,South America,234.89,30,7047,Prophet,0.7341,750,2394
+2026-10-01,Cough Syrup,South America,256.01,31,7936,Prophet,0.7341,818,2610
+2026-11-01,Cough Syrup,South America,296.95,30,8908,Prophet,0.7341,949,3028
+2026-12-01,Cough Syrup,South America,355.45,31,11019,Prophet,0.7341,1136,3624
+2026-01-01,Cough Syrup,South Asia,401.71,31,12453,Prophet,0.7754,1356,4168
+2026-02-01,Cough Syrup,South Asia,451.24,28,12635,Prophet,0.7754,1523,4682
+2026-03-01,Cough Syrup,South Asia,510.71,31,15832,Prophet,0.7754,1723,5298
+2026-04-01,Cough Syrup,South Asia,520.16,30,15605,Prophet,0.7754,1755,5396
+2026-05-01,Cough Syrup,South Asia,447.06,31,13859,Prophet,0.7754,1509,4638
+2026-06-01,Cough Syrup,South Asia,359.38,30,10782,Prophet,0.7754,1213,3729
+2026-07-01,Cough Syrup,South Asia,314.22,31,9741,Prophet,0.7754,1060,3260
+2026-08-01,Cough Syrup,South Asia,277.34,31,8598,Prophet,0.7754,936,2877
+2026-09-01,Cough Syrup,South Asia,235.87,30,7076,Prophet,0.7754,796,2447
+2026-10-01,Cough Syrup,South Asia,241.12,31,7475,Prophet,0.7754,814,2502
+2026-11-01,Cough Syrup,South Asia,306.66,30,9200,Prophet,0.7754,1035,3182
+2026-12-01,Cough Syrup,South Asia,367.82,31,11402,Prophet,0.7754,1241,3816
+2026-01-01,Ibuprofen,Africa,440.48,31,13655,Prophet,0.6645,1274,4357
+2026-02-01,Ibuprofen,Africa,484.04,28,13553,Prophet,0.6645,1400,4788
+2026-03-01,Ibuprofen,Africa,524.62,31,16263,Prophet,0.6645,1517,5189
+2026-04-01,Ibuprofen,Africa,536.68,30,16100,Prophet,0.6645,1552,5309
+2026-05-01,Ibuprofen,Africa,479.92,31,14877,Prophet,0.6645,1388,4747
+2026-06-01,Ibuprofen,Africa,373.8,30,11214,Prophet,0.6645,1081,3698
+2026-07-01,Ibuprofen,Africa,286.16,31,8871,Prophet,0.6645,828,2831
+2026-08-01,Ibuprofen,Africa,243.41,31,7546,Prophet,0.6645,704,2408
+2026-09-01,Ibuprofen,Africa,240.9,30,7227,Prophet,0.6645,697,2383
+2026-10-01,Ibuprofen,Africa,270.06,31,8372,Prophet,0.6645,781,2671
+2026-11-01,Ibuprofen,Africa,328.91,30,9867,Prophet,0.6645,951,3253
+2026-12-01,Ibuprofen,Africa,391.2,31,12127,Prophet,0.6645,1131,3869
+2026-01-01,Ibuprofen,East Asia,420.18,31,13025,Prophet,0.5965,1091,4032
+2026-02-01,Ibuprofen,East Asia,463.52,28,12979,Prophet,0.5965,1203,4448
+2026-03-01,Ibuprofen,East Asia,507.81,31,15742,Prophet,0.5965,1318,4873
+2026-04-01,Ibuprofen,East Asia,507.4,30,15222,Prophet,0.5965,1317,4869
+2026-05-01,Ibuprofen,East Asia,435.46,31,13499,Prophet,0.5965,1130,4178
+2026-06-01,Ibuprofen,East Asia,347.08,30,10413,Prophet,0.5965,901,3331
+2026-07-01,Ibuprofen,East Asia,297.7,31,9229,Prophet,0.5965,773,2857
+2026-08-01,Ibuprofen,East Asia,265.12,31,8219,Prophet,0.5965,688,2544
+2026-09-01,Ibuprofen,East Asia,236.16,30,7085,Prophet,0.5965,613,2266
+2026-10-01,Ibuprofen,East Asia,247.67,31,7678,Prophet,0.5965,643,2377
+2026-11-01,Ibuprofen,East Asia,313.02,30,9391,Prophet,0.5965,813,3004
+2026-12-01,Ibuprofen,East Asia,379.04,31,11750,Prophet,0.5965,984,3637
+2026-01-01,Ibuprofen,Europe,422.03,31,13083,Prophet,0.465,854,3808
+2026-02-01,Ibuprofen,Europe,467.83,28,13099,Prophet,0.465,947,4222
+2026-03-01,Ibuprofen,Europe,491.85,31,15247,Prophet,0.465,995,4438
+2026-04-01,Ibuprofen,Europe,483.79,30,14514,Prophet,0.465,979,4366
+2026-05-01,Ibuprofen,Europe,435.44,31,13499,Prophet,0.465,881,3929
+2026-06-01,Ibuprofen,Europe,367.98,30,11040,Prophet,0.465,745,3321
+2026-07-01,Ibuprofen,Europe,312.82,31,9698,Prophet,0.465,633,2823
+2026-08-01,Ibuprofen,Europe,269.68,31,8360,Prophet,0.465,546,2434
+2026-09-01,Ibuprofen,Europe,240.2,30,7206,Prophet,0.465,486,2167
+2026-10-01,Ibuprofen,Europe,243.01,31,7533,Prophet,0.465,492,2193
+2026-11-01,Ibuprofen,Europe,290.45,30,8714,Prophet,0.465,588,2621
+2026-12-01,Ibuprofen,Europe,358.69,31,11119,Prophet,0.465,726,3237
+2026-01-01,Ibuprofen,Middle East,425.18,31,13181,Prophet,0.7906,1463,4439
+2026-02-01,Ibuprofen,Middle East,485.6,28,13597,Prophet,0.7906,1671,5070
+2026-03-01,Ibuprofen,Middle East,521.98,31,16181,Prophet,0.7906,1796,5450
+2026-04-01,Ibuprofen,Middle East,498.88,30,14966,Prophet,0.7906,1716,5208
+2026-05-01,Ibuprofen,Middle East,423.25,31,13121,Prophet,0.7906,1456,4419
+2026-06-01,Ibuprofen,Middle East,346.39,30,10392,Prophet,0.7906,1192,3617
+2026-07-01,Ibuprofen,Middle East,297.44,31,9221,Prophet,0.7906,1023,3105
+2026-08-01,Ibuprofen,Middle East,258.98,31,8028,Prophet,0.7906,891,2704
+2026-09-01,Ibuprofen,Middle East,238.63,30,7159,Prophet,0.7906,821,2491
+2026-10-01,Ibuprofen,Middle East,260.69,31,8081,Prophet,0.7906,897,2722
+2026-11-01,Ibuprofen,Middle East,317.35,30,9521,Prophet,0.7906,1092,3313
+2026-12-01,Ibuprofen,Middle East,372.11,31,11535,Prophet,0.7906,1280,3885
+2026-01-01,Ibuprofen,North America,493.15,31,15288,Prophet,0.5949,1277,4729
+2026-02-01,Ibuprofen,North America,491.0,28,13748,Prophet,0.5949,1271,4708
+2026-03-01,Ibuprofen,North America,479.74,31,14872,Prophet,0.5949,1242,4600
+2026-04-01,Ibuprofen,North America,485.44,30,14563,Prophet,0.5949,1257,4655
+2026-05-01,Ibuprofen,North America,459.97,31,14259,Prophet,0.5949,1191,4411
+2026-06-01,Ibuprofen,North America,376.88,30,11306,Prophet,0.5949,976,3614
+2026-07-01,Ibuprofen,North America,297.87,31,9234,Prophet,0.5949,771,2856
+2026-08-01,Ibuprofen,North America,261.01,31,8091,Prophet,0.5949,676,2503
+2026-09-01,Ibuprofen,North America,245.95,30,7378,Prophet,0.5949,637,2359
+2026-10-01,Ibuprofen,North America,249.33,31,7729,Prophet,0.5949,645,2390
+2026-11-01,Ibuprofen,North America,314.11,30,9423,Prophet,0.5949,813,3012
+2026-12-01,Ibuprofen,North America,422.05,31,13083,Prophet,0.5949,1093,4047
+2026-01-01,Ibuprofen,Oceania,425.91,31,13203,Prophet,0.663,1229,4210
+2026-02-01,Ibuprofen,Oceania,478.26,28,13391,Prophet,0.663,1380,4728
+2026-03-01,Ibuprofen,Oceania,511.38,31,15853,Prophet,0.663,1475,5055
+2026-04-01,Ibuprofen,Oceania,493.91,30,14817,Prophet,0.663,1425,4882
+2026-05-01,Ibuprofen,Oceania,434.47,31,13469,Prophet,0.663,1254,4295
+2026-06-01,Ibuprofen,Oceania,372.46,30,11174,Prophet,0.663,1075,3682
+2026-07-01,Ibuprofen,Oceania,318.16,31,9863,Prophet,0.663,918,3145
+2026-08-01,Ibuprofen,Oceania,256.81,31,7961,Prophet,0.663,741,2539
+2026-09-01,Ibuprofen,Oceania,221.73,30,6652,Prophet,0.663,640,2192
+2026-10-01,Ibuprofen,Oceania,250.5,31,7766,Prophet,0.663,723,2476
+2026-11-01,Ibuprofen,Oceania,321.41,30,9642,Prophet,0.663,927,3177
+2026-12-01,Ibuprofen,Oceania,379.74,31,11772,Prophet,0.663,1096,3754
+2026-01-01,Ibuprofen,South America,429.21,31,13306,Prophet,0.6037,1128,4132
+2026-02-01,Ibuprofen,South America,469.28,28,13140,Prophet,0.6037,1233,4518
+2026-03-01,Ibuprofen,South America,487.69,31,15118,Prophet,0.6037,1281,4695
+2026-04-01,Ibuprofen,South America,470.28,30,14108,Prophet,0.6037,1236,4528
+2026-05-01,Ibuprofen,South America,425.74,31,13198,Prophet,0.6037,1119,4099
+2026-06-01,Ibuprofen,South America,373.46,30,11204,Prophet,0.6037,981,3595
+2026-07-01,Ibuprofen,South America,320.09,31,9923,Prophet,0.6037,841,3082
+2026-08-01,Ibuprofen,South America,265.76,31,8239,Prophet,0.6037,698,2558
+2026-09-01,Ibuprofen,South America,242.12,30,7263,Prophet,0.6037,636,2331
+2026-10-01,Ibuprofen,South America,270.23,31,8377,Prophet,0.6037,710,2602
+2026-11-01,Ibuprofen,South America,330.34,30,9910,Prophet,0.6037,868,3180
+2026-12-01,Ibuprofen,South America,384.09,31,11907,Prophet,0.6037,1009,3698
+2026-01-01,Ibuprofen,South Asia,443.65,31,13753,Prophet,0.6528,1260,4366
+2026-02-01,Ibuprofen,South Asia,479.01,28,13412,Prophet,0.6528,1361,4714
+2026-03-01,Ibuprofen,South Asia,504.31,31,15634,Prophet,0.6528,1433,4963
+2026-04-01,Ibuprofen,South Asia,491.41,30,14742,Prophet,0.6528,1396,4836
+2026-05-01,Ibuprofen,South Asia,431.27,31,13369,Prophet,0.6528,1225,4244
+2026-06-01,Ibuprofen,South Asia,360.98,30,10830,Prophet,0.6528,1026,3553
+2026-07-01,Ibuprofen,South Asia,309.34,31,9589,Prophet,0.6528,879,3044
+2026-08-01,Ibuprofen,South Asia,260.68,31,8081,Prophet,0.6528,741,2566
+2026-09-01,Ibuprofen,South Asia,227.01,30,6810,Prophet,0.6528,645,2234
+2026-10-01,Ibuprofen,South Asia,248.16,31,7693,Prophet,0.6528,705,2442
+2026-11-01,Ibuprofen,South Asia,324.34,30,9730,Prophet,0.6528,921,3191
+2026-12-01,Ibuprofen,South Asia,397.74,31,12330,Prophet,0.6528,1130,3914
+2026-01-01,Metformin,Africa,424.25,31,13152,Prophet,0.5397,996,3966
+2026-02-01,Metformin,Africa,487.32,28,13645,Prophet,0.5397,1145,4556
+2026-03-01,Metformin,Africa,515.5,31,15980,Prophet,0.5397,1211,4820
+2026-04-01,Metformin,Africa,500.03,30,15001,Prophet,0.5397,1174,4674
+2026-05-01,Metformin,Africa,439.29,31,13618,Prophet,0.5397,1032,4107
+2026-06-01,Metformin,Africa,354.04,30,10621,Prophet,0.5397,832,3310
+2026-07-01,Metformin,Africa,285.07,31,8837,Prophet,0.5397,670,2665
+2026-08-01,Metformin,Africa,248.75,31,7711,Prophet,0.5397,584,2325
+2026-09-01,Metformin,Africa,243.05,30,7291,Prophet,0.5397,571,2272
+2026-10-01,Metformin,Africa,256.8,31,7961,Prophet,0.5397,603,2401
+2026-11-01,Metformin,Africa,292.36,30,8771,Prophet,0.5397,687,2734
+2026-12-01,Metformin,Africa,350.39,31,10862,Prophet,0.5397,823,3276
+2026-01-01,Metformin,East Asia,444.15,31,13769,Prophet,0.78,1508,4617
+2026-02-01,Metformin,East Asia,468.45,28,13117,Prophet,0.78,1590,4869
+2026-03-01,Metformin,East Asia,480.67,31,14901,Prophet,0.78,1632,4997
+2026-04-01,Metformin,East Asia,492.78,30,14783,Prophet,0.78,1673,5122
+2026-05-01,Metformin,East Asia,464.42,31,14397,Prophet,0.78,1576,4827
+2026-06-01,Metformin,East Asia,379.45,30,11383,Prophet,0.78,1288,3944
+2026-07-01,Metformin,East Asia,294.88,31,9141,Prophet,0.78,1001,3065
+2026-08-01,Metformin,East Asia,251.53,31,7797,Prophet,0.78,854,2615
+2026-09-01,Metformin,East Asia,240.7,30,7221,Prophet,0.78,817,2502
+2026-10-01,Metformin,East Asia,248.72,31,7710,Prophet,0.78,844,2585
+2026-11-01,Metformin,East Asia,296.92,30,8908,Prophet,0.78,1008,3086
+2026-12-01,Metformin,East Asia,377.47,31,11701,Prophet,0.78,1281,3923
+2026-01-01,Metformin,Europe,407.72,31,12639,Prophet,0.3875,688,3542
+2026-02-01,Metformin,Europe,481.03,28,13469,Prophet,0.3875,811,4178
+2026-03-01,Metformin,Europe,526.27,31,16315,Prophet,0.3875,887,4571
+2026-04-01,Metformin,Europe,508.25,30,15248,Prophet,0.3875,857,4415
+2026-05-01,Metformin,Europe,433.8,31,13448,Prophet,0.3875,732,3769
+2026-06-01,Metformin,Europe,352.46,30,10574,Prophet,0.3875,594,3061
+2026-07-01,Metformin,Europe,297.0,31,9207,Prophet,0.3875,501,2580
+2026-08-01,Metformin,Europe,258.52,31,8014,Prophet,0.3875,436,2246
+2026-09-01,Metformin,Europe,243.39,30,7302,Prophet,0.3875,410,2114
+2026-10-01,Metformin,Europe,262.62,31,8141,Prophet,0.3875,443,2281
+2026-11-01,Metformin,Europe,305.17,30,9155,Prophet,0.3875,515,2651
+2026-12-01,Metformin,Europe,349.85,31,10845,Prophet,0.3875,590,3039
+2026-01-01,Metformin,Middle East,438.15,31,13583,Prophet,0.2815,537,3604
+2026-02-01,Metformin,Middle East,461.14,28,12912,Prophet,0.2815,565,3793
+2026-03-01,Metformin,Middle East,472.48,31,14647,Prophet,0.2815,579,3886
+2026-04-01,Metformin,Middle East,472.19,30,14166,Prophet,0.2815,578,3883
+2026-05-01,Metformin,Middle East,435.06,31,13487,Prophet,0.2815,533,3578
+2026-06-01,Metformin,Middle East,362.41,30,10872,Prophet,0.2815,444,2981
+2026-07-01,Metformin,Middle East,295.63,31,9165,Prophet,0.2815,362,2431
+2026-08-01,Metformin,Middle East,253.24,31,7850,Prophet,0.2815,310,2083
+2026-09-01,Metformin,Middle East,235.31,30,7059,Prophet,0.2815,288,1935
+2026-10-01,Metformin,Middle East,248.68,31,7709,Prophet,0.2815,305,2046
+2026-11-01,Metformin,Middle East,306.45,30,9194,Prophet,0.2815,375,2520
+2026-12-01,Metformin,Middle East,382.44,31,11856,Prophet,0.2815,469,3146
+2026-01-01,Metformin,North America,412.09,31,12775,Prophet,0.7985,1432,4317
+2026-02-01,Metformin,North America,460.42,28,12892,Prophet,0.7985,1600,4823
+2026-03-01,Metformin,North America,483.94,31,15002,Prophet,0.7985,1682,5070
+2026-04-01,Metformin,North America,469.45,30,14084,Prophet,0.7985,1631,4917
+2026-05-01,Metformin,North America,434.91,31,13482,Prophet,0.7985,1511,4555
+2026-06-01,Metformin,North America,390.86,30,11726,Prophet,0.7985,1358,4094
+2026-07-01,Metformin,North America,328.77,31,10192,Prophet,0.7985,1142,3443
+2026-08-01,Metformin,North America,261.56,31,8108,Prophet,0.7985,909,2740
+2026-09-01,Metformin,North America,243.7,30,7311,Prophet,0.7985,847,2553
+2026-10-01,Metformin,North America,284.54,31,8821,Prophet,0.7985,989,2981
+2026-11-01,Metformin,North America,338.72,30,10162,Prophet,0.7985,1177,3548
+2026-12-01,Metformin,North America,373.59,31,11581,Prophet,0.7985,1298,3913
+2026-01-01,Metformin,Oceania,441.79,31,13696,Prophet,0.6064,1166,4259
+2026-02-01,Metformin,Oceania,498.75,28,13965,Prophet,0.6064,1316,4807
+2026-03-01,Metformin,Oceania,524.19,31,16250,Prophet,0.6064,1383,5052
+2026-04-01,Metformin,Oceania,494.66,30,14840,Prophet,0.6064,1305,4768
+2026-05-01,Metformin,Oceania,436.1,31,13519,Prophet,0.6064,1151,4204
+2026-06-01,Metformin,Oceania,389.14,30,11674,Prophet,0.6064,1027,3751
+2026-07-01,Metformin,Oceania,346.6,31,10745,Prophet,0.6064,915,3341
+2026-08-01,Metformin,Oceania,281.89,31,8739,Prophet,0.6064,744,2717
+2026-09-01,Metformin,Oceania,233.17,30,6995,Prophet,0.6064,615,2247
+2026-10-01,Metformin,Oceania,250.81,31,7775,Prophet,0.6064,662,2418
+2026-11-01,Metformin,Oceania,319.03,30,9571,Prophet,0.6064,842,3075
+2026-12-01,Metformin,Oceania,384.01,31,11904,Prophet,0.6064,1013,3701
+2026-01-01,Metformin,South America,450.03,31,13951,Prophet,0.8864,1736,4886
+2026-02-01,Metformin,South America,488.1,28,13667,Prophet,0.8864,1883,5300
+2026-03-01,Metformin,South America,508.44,31,15762,Prophet,0.8864,1961,5520
+2026-04-01,Metformin,South America,497.68,30,14930,Prophet,0.8864,1920,5404
+2026-05-01,Metformin,South America,443.19,31,13739,Prophet,0.8864,1710,4812
+2026-06-01,Metformin,South America,371.08,30,11133,Prophet,0.8864,1431,4029
+2026-07-01,Metformin,South America,318.1,31,9861,Prophet,0.8864,1227,3454
+2026-08-01,Metformin,South America,277.39,31,8599,Prophet,0.8864,1070,3012
+2026-09-01,Metformin,South America,245.44,30,7363,Prophet,0.8864,947,2665
+2026-10-01,Metformin,South America,249.74,31,7742,Prophet,0.8864,963,2711
+2026-11-01,Metformin,South America,308.98,30,9269,Prophet,0.8864,1192,3355
+2026-12-01,Metformin,South America,387.96,31,12027,Prophet,0.8864,1497,4213
+2026-01-01,Metformin,South Asia,430.18,31,13335,Prophet,0.4439,831,3842
+2026-02-01,Metformin,South Asia,503.66,28,14102,Prophet,0.4439,973,4499
+2026-03-01,Metformin,South Asia,530.6,31,16448,Prophet,0.4439,1025,4739
+2026-04-01,Metformin,South Asia,497.44,30,14923,Prophet,0.4439,961,4443
+2026-05-01,Metformin,South Asia,440.12,31,13644,Prophet,0.4439,850,3931
+2026-06-01,Metformin,South Asia,382.9,30,11487,Prophet,0.4439,740,3420
+2026-07-01,Metformin,South Asia,318.92,31,9886,Prophet,0.4439,616,2848
+2026-08-01,Metformin,South Asia,255.43,31,7918,Prophet,0.4439,493,2281
+2026-09-01,Metformin,South Asia,240.45,30,7213,Prophet,0.4439,465,2148
+2026-10-01,Metformin,South Asia,277.86,31,8614,Prophet,0.4439,537,2482
+2026-11-01,Metformin,South Asia,326.08,30,9782,Prophet,0.4439,630,2913
+2026-12-01,Metformin,South Asia,366.96,31,11376,Prophet,0.4439,709,3278
+2026-01-01,Multivitamin,Africa,443.27,31,13741,Prophet,0.8956,1728,4831
+2026-02-01,Multivitamin,Africa,508.2,28,14230,Prophet,0.8956,1981,5538
+2026-03-01,Multivitamin,Africa,547.07,31,16959,Prophet,0.8956,2132,5961
+2026-04-01,Multivitamin,Africa,536.16,30,16085,Prophet,0.8956,2090,5843
+2026-05-01,Multivitamin,Africa,453.12,31,14047,Prophet,0.8956,1766,4938
+2026-06-01,Multivitamin,Africa,340.51,30,10215,Prophet,0.8956,1327,3711
+2026-07-01,Multivitamin,Africa,275.58,31,8543,Prophet,0.8956,1074,3003
+2026-08-01,Multivitamin,Africa,262.73,31,8145,Prophet,0.8956,1024,2863
+2026-09-01,Multivitamin,Africa,261.61,30,7848,Prophet,0.8956,1020,2851
+2026-10-01,Multivitamin,Africa,262.9,31,8150,Prophet,0.8956,1025,2865
+2026-11-01,Multivitamin,Africa,297.05,30,8911,Prophet,0.8956,1158,3237
+2026-12-01,Multivitamin,Africa,365.51,31,11331,Prophet,0.8956,1425,3984
+2026-01-01,Multivitamin,East Asia,417.39,31,12939,Prophet,0.513,932,3854
+2026-02-01,Multivitamin,East Asia,484.08,28,13554,Prophet,0.513,1081,4470
+2026-03-01,Multivitamin,East Asia,533.48,31,16538,Prophet,0.513,1191,4925
+2026-04-01,Multivitamin,East Asia,539.47,30,16184,Prophet,0.513,1204,4980
+2026-05-01,Multivitamin,East Asia,491.42,31,15234,Prophet,0.513,1097,4537
+2026-06-01,Multivitamin,East Asia,411.56,30,12347,Prophet,0.513,919,3800
+2026-07-01,Multivitamin,East Asia,328.09,31,10171,Prophet,0.513,732,3029
+2026-08-01,Multivitamin,East Asia,256.52,31,7952,Prophet,0.513,573,2369
+2026-09-01,Multivitamin,East Asia,229.03,30,6871,Prophet,0.513,511,2114
+2026-10-01,Multivitamin,East Asia,255.48,31,7920,Prophet,0.513,570,2358
+2026-11-01,Multivitamin,East Asia,310.75,30,9323,Prophet,0.513,694,2869
+2026-12-01,Multivitamin,East Asia,362.22,31,11229,Prophet,0.513,809,3345
+2026-01-01,Multivitamin,Europe,437.8,31,13572,Prophet,0.8647,1647,4712
+2026-02-01,Multivitamin,Europe,481.42,28,13480,Prophet,0.8647,1812,5182
+2026-03-01,Multivitamin,Europe,494.19,31,15320,Prophet,0.8647,1860,5319
+2026-04-01,Multivitamin,Europe,483.01,30,14490,Prophet,0.8647,1818,5199
+2026-05-01,Multivitamin,Europe,436.82,31,13541,Prophet,0.8647,1644,4702
+2026-06-01,Multivitamin,Europe,361.69,30,10851,Prophet,0.8647,1361,3893
+2026-07-01,Multivitamin,Europe,301.66,31,9351,Prophet,0.8647,1135,3247
+2026-08-01,Multivitamin,Europe,275.22,31,8532,Prophet,0.8647,1036,2963
+2026-09-01,Multivitamin,Europe,266.19,30,7986,Prophet,0.8647,1002,2865
+2026-10-01,Multivitamin,Europe,264.49,31,8199,Prophet,0.8647,995,2846
+2026-11-01,Multivitamin,Europe,294.36,30,8831,Prophet,0.8647,1108,3169
+2026-12-01,Multivitamin,Europe,362.44,31,11236,Prophet,0.8647,1364,3901
+2026-01-01,Multivitamin,Middle East,417.69,31,12948,Prophet,0.7189,1307,4231
+2026-02-01,Multivitamin,Middle East,468.89,28,13129,Prophet,0.7189,1467,4749
+2026-03-01,Multivitamin,Middle East,483.74,31,14996,Prophet,0.7189,1513,4899
+2026-04-01,Multivitamin,Middle East,481.35,30,14440,Prophet,0.7189,1506,4875
+2026-05-01,Multivitamin,Middle East,463.83,31,14379,Prophet,0.7189,1451,4698
+2026-06-01,Multivitamin,Middle East,406.42,30,12193,Prophet,0.7189,1272,4117
+2026-07-01,Multivitamin,Middle East,318.85,31,9884,Prophet,0.7189,998,3230
+2026-08-01,Multivitamin,Middle East,250.43,31,7763,Prophet,0.7189,783,2536
+2026-09-01,Multivitamin,Middle East,239.98,30,7199,Prophet,0.7189,751,2431
+2026-10-01,Multivitamin,Middle East,263.45,31,8167,Prophet,0.7189,824,2668
+2026-11-01,Multivitamin,Middle East,297.47,30,8924,Prophet,0.7189,931,3013
+2026-12-01,Multivitamin,Middle East,348.06,31,10790,Prophet,0.7189,1089,3525
+2026-01-01,Multivitamin,North America,444.08,31,13766,Prophet,0.4954,957,4066
+2026-02-01,Multivitamin,North America,501.44,28,14040,Prophet,0.4954,1081,4591
+2026-03-01,Multivitamin,North America,506.42,31,15699,Prophet,0.4954,1092,4637
+2026-04-01,Multivitamin,North America,477.27,30,14318,Prophet,0.4954,1029,4370
+2026-05-01,Multivitamin,North America,433.16,31,13428,Prophet,0.4954,934,3966
+2026-06-01,Multivitamin,North America,370.94,30,11128,Prophet,0.4954,800,3397
+2026-07-01,Multivitamin,North America,305.58,31,9473,Prophet,0.4954,659,2798
+2026-08-01,Multivitamin,North America,264.07,31,8186,Prophet,0.4954,569,2417
+2026-09-01,Multivitamin,North America,259.04,30,7771,Prophet,0.4954,558,2371
+2026-10-01,Multivitamin,North America,271.07,31,8403,Prophet,0.4954,584,2481
+2026-11-01,Multivitamin,North America,298.9,30,8967,Prophet,0.4954,644,2736
+2026-12-01,Multivitamin,North America,358.85,31,11124,Prophet,0.4954,774,3286
+2026-01-01,Multivitamin,Oceania,443.06,31,13735,Prophet,0.7599,1465,4566
+2026-02-01,Multivitamin,Oceania,542.67,28,15195,Prophet,0.7599,1795,5594
+2026-03-01,Multivitamin,Oceania,547.57,31,16975,Prophet,0.7599,1811,5644
+2026-04-01,Multivitamin,Oceania,473.85,30,14216,Prophet,0.7599,1567,4884
+2026-05-01,Multivitamin,Oceania,414.1,31,12837,Prophet,0.7599,1369,4268
+2026-06-01,Multivitamin,Oceania,385.96,30,11579,Prophet,0.7599,1276,3978
+2026-07-01,Multivitamin,Oceania,338.78,31,10502,Prophet,0.7599,1120,3491
+2026-08-01,Multivitamin,Oceania,272.6,31,8451,Prophet,0.7599,901,2809
+2026-09-01,Multivitamin,Oceania,250.65,30,7520,Prophet,0.7599,829,2584
+2026-10-01,Multivitamin,Oceania,273.13,31,8467,Prophet,0.7599,903,2815
+2026-11-01,Multivitamin,Oceania,298.02,30,8940,Prophet,0.7599,986,3072
+2026-12-01,Multivitamin,Oceania,340.61,31,10559,Prophet,0.7599,1126,3510
+2026-01-01,Multivitamin,South America,458.1,31,14201,Prophet,0.652,1300,4507
+2026-02-01,Multivitamin,South America,493.06,28,13806,Prophet,0.652,1399,4850
+2026-03-01,Multivitamin,South America,516.19,31,16002,Prophet,0.652,1465,5078
+2026-04-01,Multivitamin,South America,507.35,30,15220,Prophet,0.652,1440,4991
+2026-05-01,Multivitamin,South America,438.55,31,13595,Prophet,0.652,1244,4314
+2026-06-01,Multivitamin,South America,347.06,30,10412,Prophet,0.652,985,3414
+2026-07-01,Multivitamin,South America,296.76,31,9200,Prophet,0.652,842,2919
+2026-08-01,Multivitamin,South America,276.55,31,8573,Prophet,0.652,785,2721
+2026-09-01,Multivitamin,South America,253.55,30,7607,Prophet,0.652,719,2494
+2026-10-01,Multivitamin,South America,250.93,31,7779,Prophet,0.652,712,2469
+2026-11-01,Multivitamin,South America,307.99,30,9240,Prophet,0.652,874,3030
+2026-12-01,Multivitamin,South America,394.0,31,12214,Prophet,0.652,1118,3876
+2026-01-01,Multivitamin,South Asia,446.59,31,13844,Prophet,0.3426,666,3792
+2026-02-01,Multivitamin,South Asia,466.77,28,13070,Prophet,0.3426,696,3963
+2026-03-01,Multivitamin,South Asia,470.48,31,14585,Prophet,0.3426,701,3994
+2026-04-01,Multivitamin,South Asia,463.46,30,13904,Prophet,0.3426,691,3935
+2026-05-01,Multivitamin,South Asia,437.36,31,13558,Prophet,0.3426,652,3714
+2026-06-01,Multivitamin,South Asia,387.38,30,11621,Prophet,0.3426,578,3290
+2026-07-01,Multivitamin,South Asia,325.86,31,10102,Prophet,0.3426,486,2767
+2026-08-01,Multivitamin,South Asia,265.19,31,8221,Prophet,0.3426,395,2251
+2026-09-01,Multivitamin,South Asia,231.79,30,6954,Prophet,0.3426,346,1969
+2026-10-01,Multivitamin,South Asia,248.91,31,7716,Prophet,0.3426,371,2113
+2026-11-01,Multivitamin,South Asia,315.99,30,9480,Prophet,0.3426,471,2683
+2026-12-01,Multivitamin,South Asia,393.11,31,12186,Prophet,0.3426,586,3338
+2026-01-01,Paracetamol,Africa,435.0,31,13485,Prophet,0.5612,1062,4107
+2026-02-01,Paracetamol,Africa,493.33,28,13813,Prophet,0.5612,1205,4658
+2026-03-01,Paracetamol,Africa,518.32,31,16068,Prophet,0.5612,1266,4894
+2026-04-01,Paracetamol,Africa,487.09,30,14613,Prophet,0.5612,1190,4600
+2026-05-01,Paracetamol,Africa,423.66,31,13134,Prophet,0.5612,1035,4001
+2026-06-01,Paracetamol,Africa,367.28,30,11019,Prophet,0.5612,897,3468
+2026-07-01,Paracetamol,Africa,319.07,31,9891,Prophet,0.5612,779,3012
+2026-08-01,Paracetamol,Africa,260.79,31,8084,Prophet,0.5612,637,2463
+2026-09-01,Paracetamol,Africa,225.41,30,6762,Prophet,0.5612,551,2129
+2026-10-01,Paracetamol,Africa,249.37,31,7731,Prophet,0.5612,609,2355
+2026-11-01,Paracetamol,Africa,314.65,30,9440,Prophet,0.5612,768,2971
+2026-12-01,Paracetamol,Africa,376.33,31,11666,Prophet,0.5612,919,3553
+2026-01-01,Paracetamol,East Asia,455.69,31,14126,Prophet,0.4822,956,4146
+2026-02-01,Paracetamol,East Asia,499.62,28,13989,Prophet,0.4822,1048,4545
+2026-03-01,Paracetamol,East Asia,497.05,31,15409,Prophet,0.4822,1043,4522
+2026-04-01,Paracetamol,East Asia,474.71,30,14241,Prophet,0.4822,996,4319
+2026-05-01,Paracetamol,East Asia,432.79,31,13417,Prophet,0.4822,908,3938
+2026-06-01,Paracetamol,East Asia,360.16,30,10805,Prophet,0.4822,756,3277
+2026-07-01,Paracetamol,East Asia,290.44,31,9004,Prophet,0.4822,609,2642
+2026-08-01,Paracetamol,East Asia,254.51,31,7890,Prophet,0.4822,534,2316
+2026-09-01,Paracetamol,East Asia,245.93,30,7378,Prophet,0.4822,516,2238
+2026-10-01,Paracetamol,East Asia,246.82,31,7651,Prophet,0.4822,518,2246
+2026-11-01,Paracetamol,East Asia,280.34,30,8410,Prophet,0.4822,588,2550
+2026-12-01,Paracetamol,East Asia,362.08,31,11225,Prophet,0.4822,760,3295
+2026-01-01,Paracetamol,Europe,422.9,31,13110,Prophet,0.4526,833,3793
+2026-02-01,Paracetamol,Europe,491.72,28,13768,Prophet,0.4526,969,4411
+2026-03-01,Paracetamol,Europe,510.19,31,15816,Prophet,0.4526,1005,4576
+2026-04-01,Paracetamol,Europe,466.97,30,14009,Prophet,0.4526,920,4189
+2026-05-01,Paracetamol,Europe,410.37,31,12722,Prophet,0.4526,808,3681
+2026-06-01,Paracetamol,Europe,370.36,30,11111,Prophet,0.4526,729,3322
+2026-07-01,Paracetamol,Europe,325.1,31,10078,Prophet,0.4526,640,2916
+2026-08-01,Paracetamol,Europe,263.94,31,8182,Prophet,0.4526,520,2368
+2026-09-01,Paracetamol,Europe,236.04,30,7081,Prophet,0.4526,465,2117
+2026-10-01,Paracetamol,Europe,264.0,31,8184,Prophet,0.4526,520,2368
+2026-11-01,Paracetamol,Europe,313.61,30,9408,Prophet,0.4526,618,2813
+2026-12-01,Paracetamol,Europe,359.12,31,11133,Prophet,0.4526,707,3221
+2026-01-01,Paracetamol,Middle East,431.1,31,13364,Prophet,0.8107,1521,4539
+2026-02-01,Paracetamol,Middle East,495.66,28,13878,Prophet,0.8107,1749,5219
+2026-03-01,Paracetamol,Middle East,509.97,31,15809,Prophet,0.8107,1799,5369
+2026-04-01,Paracetamol,Middle East,473.99,30,14220,Prophet,0.8107,1672,4990
+2026-05-01,Paracetamol,Middle East,424.05,31,13145,Prophet,0.8107,1496,4464
+2026-06-01,Paracetamol,Middle East,372.91,30,11187,Prophet,0.8107,1316,3926
+2026-07-01,Paracetamol,Middle East,311.59,31,9659,Prophet,0.8107,1099,3280
+2026-08-01,Paracetamol,Middle East,251.58,31,7799,Prophet,0.8107,888,2649
+2026-09-01,Paracetamol,Middle East,236.49,30,7095,Prophet,0.8107,834,2489
+2026-10-01,Paracetamol,Middle East,267.54,31,8294,Prophet,0.8107,944,2817
+2026-11-01,Paracetamol,Middle East,313.07,30,9392,Prophet,0.8107,1105,3296
+2026-12-01,Paracetamol,Middle East,361.76,31,11214,Prophet,0.8107,1276,3808
+2026-01-01,Paracetamol,North America,457.98,31,14198,Prophet,0.4737,944,4150
+2026-02-01,Paracetamol,North America,492.5,28,13790,Prophet,0.4737,1015,4462
+2026-03-01,Paracetamol,North America,486.24,31,15074,Prophet,0.4737,1002,4406
+2026-04-01,Paracetamol,North America,459.87,30,13796,Prophet,0.4737,948,4167
+2026-05-01,Paracetamol,North America,422.09,31,13085,Prophet,0.4737,870,3825
+2026-06-01,Paracetamol,North America,372.31,30,11169,Prophet,0.4737,768,3374
+2026-07-01,Paracetamol,North America,326.15,31,10111,Prophet,0.4737,672,2955
+2026-08-01,Paracetamol,North America,289.48,31,8974,Prophet,0.4737,597,2623
+2026-09-01,Paracetamol,North America,261.64,30,7849,Prophet,0.4737,539,2370
+2026-10-01,Paracetamol,North America,254.34,31,7885,Prophet,0.4737,524,2304
+2026-11-01,Paracetamol,North America,294.1,30,8823,Prophet,0.4737,606,2665
+2026-12-01,Paracetamol,North America,376.0,31,11656,Prophet,0.4737,775,3407
+2026-01-01,Paracetamol,Oceania,443.98,31,13763,Prophet,0.4843,936,4044
+2026-02-01,Paracetamol,Oceania,490.55,28,13735,Prophet,0.4843,1034,4468
+2026-03-01,Paracetamol,Oceania,518.15,31,16063,Prophet,0.4843,1092,4719
+2026-04-01,Paracetamol,Oceania,509.62,30,15289,Prophet,0.4843,1074,4641
+2026-05-01,Paracetamol,Oceania,446.58,31,13844,Prophet,0.4843,941,4067
+2026-06-01,Paracetamol,Oceania,356.67,30,10700,Prophet,0.4843,752,3249
+2026-07-01,Paracetamol,Oceania,292.08,31,9055,Prophet,0.4843,616,2661
+2026-08-01,Paracetamol,Oceania,257.98,31,7997,Prophet,0.4843,544,2350
+2026-09-01,Paracetamol,Oceania,243.06,30,7292,Prophet,0.4843,512,2213
+2026-10-01,Paracetamol,Oceania,254.8,31,7899,Prophet,0.4843,537,2321
+2026-11-01,Paracetamol,Oceania,307.79,30,9234,Prophet,0.4843,649,2804
+2026-12-01,Paracetamol,Oceania,379.83,31,11775,Prophet,0.4843,801,3460
+2026-01-01,Paracetamol,South America,464.48,31,14399,Prophet,0.4988,1008,4259
+2026-02-01,Paracetamol,South America,540.18,28,15125,Prophet,0.4988,1173,4954
+2026-03-01,Paracetamol,South America,511.12,31,15845,Prophet,0.4988,1109,4687
+2026-04-01,Paracetamol,South America,442.93,30,13288,Prophet,0.4988,961,4062
+2026-05-01,Paracetamol,South America,414.85,31,12860,Prophet,0.4988,901,3805
+2026-06-01,Paracetamol,South America,383.46,30,11504,Prophet,0.4988,832,3516
+2026-07-01,Paracetamol,South America,308.7,31,9570,Prophet,0.4988,670,2831
+2026-08-01,Paracetamol,South America,250.23,31,7757,Prophet,0.4988,543,2295
+2026-09-01,Paracetamol,South America,264.28,30,7928,Prophet,0.4988,574,2424
+2026-10-01,Paracetamol,South America,292.33,31,9062,Prophet,0.4988,635,2681
+2026-11-01,Paracetamol,South America,298.81,30,8964,Prophet,0.4988,649,2741
+2026-12-01,Paracetamol,South America,346.88,31,10753,Prophet,0.4988,753,3181
+2026-01-01,Paracetamol,South Asia,484.01,31,15004,Prophet,0.5752,1212,4600
+2026-02-01,Paracetamol,South Asia,501.09,28,14030,Prophet,0.5752,1254,4762
+2026-03-01,Paracetamol,South Asia,474.52,31,14710,Prophet,0.5752,1188,4510
+2026-04-01,Paracetamol,South Asia,448.24,30,13447,Prophet,0.5752,1122,4260
+2026-05-01,Paracetamol,South Asia,431.92,31,13389,Prophet,0.5752,1081,4104
+2026-06-01,Paracetamol,South Asia,392.31,30,11769,Prophet,0.5752,982,3728
+2026-07-01,Paracetamol,South Asia,329.92,31,10227,Prophet,0.5752,826,3135
+2026-08-01,Paracetamol,South Asia,274.27,31,8502,Prophet,0.5752,687,2607
+2026-09-01,Paracetamol,South Asia,247.9,30,7437,Prophet,0.5752,621,2356
+2026-10-01,Paracetamol,South Asia,254.09,31,7877,Prophet,0.5752,636,2415
+2026-11-01,Paracetamol,South Asia,307.19,30,9216,Prophet,0.5752,769,2919
+2026-12-01,Paracetamol,South Asia,399.94,31,12398,Prophet,0.5752,1001,3801
+2026-01-01,Vitamin C,Africa,422.0,31,13082,Prophet,0.4339,797,3751
+2026-02-01,Vitamin C,Africa,453.61,28,12701,Prophet,0.4339,857,4032
+2026-03-01,Vitamin C,Africa,481.13,31,14915,Prophet,0.4339,909,4277
+2026-04-01,Vitamin C,Africa,490.03,30,14701,Prophet,0.4339,925,4355
+2026-05-01,Vitamin C,Africa,440.63,31,13660,Prophet,0.4339,832,3916
+2026-06-01,Vitamin C,Africa,352.21,30,10566,Prophet,0.4339,665,3130
+2026-07-01,Vitamin C,Africa,291.32,31,9031,Prophet,0.4339,550,2589
+2026-08-01,Vitamin C,Africa,268.11,31,8311,Prophet,0.4339,506,2383
+2026-09-01,Vitamin C,Africa,254.55,30,7636,Prophet,0.4339,481,2263
+2026-10-01,Vitamin C,Africa,254.39,31,7886,Prophet,0.4339,480,2261
+2026-11-01,Vitamin C,Africa,297.91,30,8937,Prophet,0.4339,563,2648
+2026-12-01,Vitamin C,Africa,367.55,31,11394,Prophet,0.4339,694,3267
+2026-01-01,Vitamin C,East Asia,454.44,31,14088,Prophet,0.5823,1152,4333
+2026-02-01,Vitamin C,East Asia,504.02,28,14113,Prophet,0.5823,1277,4805
+2026-03-01,Vitamin C,East Asia,512.08,31,15875,Prophet,0.5823,1298,4883
+2026-04-01,Vitamin C,East Asia,480.83,30,14425,Prophet,0.5823,1218,4584
+2026-05-01,Vitamin C,East Asia,435.2,31,13491,Prophet,0.5823,1103,4149
+2026-06-01,Vitamin C,East Asia,380.76,30,11423,Prophet,0.5823,965,3630
+2026-07-01,Vitamin C,East Asia,312.34,31,9682,Prophet,0.5823,791,2977
+2026-08-01,Vitamin C,East Asia,244.65,31,7584,Prophet,0.5823,620,2333
+2026-09-01,Vitamin C,East Asia,224.7,30,6741,Prophet,0.5823,569,2142
+2026-10-01,Vitamin C,East Asia,261.46,31,8105,Prophet,0.5823,663,2493
+2026-11-01,Vitamin C,East Asia,325.36,30,9761,Prophet,0.5823,824,3102
+2026-12-01,Vitamin C,East Asia,388.78,31,12052,Prophet,0.5823,985,3706
+2026-01-01,Vitamin C,Europe,412.09,31,12775,Prophet,0.5022,901,3786
+2026-02-01,Vitamin C,Europe,463.89,28,12989,Prophet,0.5022,1014,4261
+2026-03-01,Vitamin C,Europe,510.76,31,15834,Prophet,0.5022,1116,4691
+2026-04-01,Vitamin C,Europe,502.82,30,15085,Prophet,0.5022,1099,4619
+2026-05-01,Vitamin C,Europe,422.96,31,13112,Prophet,0.5022,924,3885
+2026-06-01,Vitamin C,Europe,338.39,30,10152,Prophet,0.5022,740,3109
+2026-07-01,Vitamin C,Europe,301.38,31,9343,Prophet,0.5022,659,2769
+2026-08-01,Vitamin C,Europe,276.78,31,8580,Prophet,0.5022,605,2542
+2026-09-01,Vitamin C,Europe,244.87,30,7346,Prophet,0.5022,535,2249
+2026-10-01,Vitamin C,Europe,248.03,31,7689,Prophet,0.5022,542,2278
+2026-11-01,Vitamin C,Europe,305.11,30,9153,Prophet,0.5022,667,2803
+2026-12-01,Vitamin C,Europe,367.26,31,11385,Prophet,0.5022,803,3374
+2026-01-01,Vitamin C,Middle East,412.07,31,12774,Prophet,0.7314,1312,4196
+2026-02-01,Vitamin C,Middle East,478.28,28,13392,Prophet,0.7314,1522,4870
+2026-03-01,Vitamin C,Middle East,519.97,31,16119,Prophet,0.7314,1655,5295
+2026-04-01,Vitamin C,Middle East,505.29,30,15159,Prophet,0.7314,1608,5145
+2026-05-01,Vitamin C,Middle East,435.22,31,13492,Prophet,0.7314,1385,4432
+2026-06-01,Vitamin C,Middle East,353.67,30,10610,Prophet,0.7314,1126,3602
+2026-07-01,Vitamin C,Middle East,297.37,31,9218,Prophet,0.7314,947,3029
+2026-08-01,Vitamin C,Middle East,262.04,31,8123,Prophet,0.7314,834,2668
+2026-09-01,Vitamin C,Middle East,250.35,30,7510,Prophet,0.7314,797,2549
+2026-10-01,Vitamin C,Middle East,269.43,31,8352,Prophet,0.7314,858,2744
+2026-11-01,Vitamin C,Middle East,311.41,30,9342,Prophet,0.7314,991,3171
+2026-12-01,Vitamin C,Middle East,356.87,31,11063,Prophet,0.7314,1136,3634
+2026-01-01,Vitamin C,North America,453.47,31,14057,Prophet,0.5959,1176,4350
+2026-02-01,Vitamin C,North America,498.49,28,13958,Prophet,0.5959,1293,4782
+2026-03-01,Vitamin C,North America,523.79,31,16237,Prophet,0.5959,1358,5025
+2026-04-01,Vitamin C,North America,522.99,30,15690,Prophet,0.5959,1356,5017
+2026-05-01,Vitamin C,North America,471.41,31,14614,Prophet,0.5959,1222,4522
+2026-06-01,Vitamin C,North America,378.08,30,11342,Prophet,0.5959,980,3627
+2026-07-01,Vitamin C,North America,298.84,31,9264,Prophet,0.5959,775,2867
+2026-08-01,Vitamin C,North America,261.53,31,8107,Prophet,0.5959,678,2509
+2026-09-01,Vitamin C,North America,258.5,30,7755,Prophet,0.5959,670,2480
+2026-10-01,Vitamin C,North America,275.67,31,8546,Prophet,0.5959,715,2645
+2026-11-01,Vitamin C,North America,321.23,30,9637,Prophet,0.5959,833,3082
+2026-12-01,Vitamin C,North America,387.89,31,12025,Prophet,0.5959,1006,3721
+2026-01-01,Vitamin C,Oceania,419.65,31,13009,Prophet,0.5069,926,3864
+2026-02-01,Vitamin C,Oceania,488.74,28,13685,Prophet,0.5069,1078,4499
+2026-03-01,Vitamin C,Oceania,519.38,31,16101,Prophet,0.5069,1146,4782
+2026-04-01,Vitamin C,Oceania,495.69,30,14871,Prophet,0.5069,1093,4563
+2026-05-01,Vitamin C,Oceania,427.16,31,13242,Prophet,0.5069,942,3932
+2026-06-01,Vitamin C,Oceania,354.51,30,10635,Prophet,0.5069,782,3264
+2026-07-01,Vitamin C,Oceania,310.31,31,9620,Prophet,0.5069,685,2857
+2026-08-01,Vitamin C,Oceania,281.4,31,8723,Prophet,0.5069,621,2591
+2026-09-01,Vitamin C,Oceania,256.36,30,7691,Prophet,0.5069,566,2361
+2026-10-01,Vitamin C,Oceania,249.74,31,7742,Prophet,0.5069,551,2299
+2026-11-01,Vitamin C,Oceania,280.19,30,8406,Prophet,0.5069,618,2579
+2026-12-01,Vitamin C,Oceania,341.68,31,10592,Prophet,0.5069,754,3146
+2026-01-01,Vitamin C,South America,452.09,31,14015,Prophet,0.7579,1491,4656
+2026-02-01,Vitamin C,South America,480.96,28,13467,Prophet,0.7579,1586,4953
+2026-03-01,Vitamin C,South America,486.43,31,15079,Prophet,0.7579,1604,5009
+2026-04-01,Vitamin C,South America,464.4,30,13932,Prophet,0.7579,1532,4783
+2026-05-01,Vitamin C,South America,427.65,31,13257,Prophet,0.7579,1411,4405
+2026-06-01,Vitamin C,South America,383.02,30,11490,Prophet,0.7579,1263,3944
+2026-07-01,Vitamin C,South America,324.94,31,10073,Prophet,0.7579,1072,3347
+2026-08-01,Vitamin C,South America,258.3,31,8007,Prophet,0.7579,852,2660
+2026-09-01,Vitamin C,South America,229.7,30,6891,Prophet,0.7579,758,2366
+2026-10-01,Vitamin C,South America,265.84,31,8241,Prophet,0.7579,877,2738
+2026-11-01,Vitamin C,South America,340.95,30,10228,Prophet,0.7579,1125,3512
+2026-12-01,Vitamin C,South America,406.03,31,12587,Prophet,0.7579,1339,4181
+2026-01-01,Vitamin C,South Asia,442.76,31,13725,Prophet,0.5491,1058,4157
+2026-02-01,Vitamin C,South Asia,496.85,28,13912,Prophet,0.5491,1187,4665
+2026-03-01,Vitamin C,South Asia,507.82,31,15742,Prophet,0.5491,1213,4768
+2026-04-01,Vitamin C,South Asia,482.04,30,14461,Prophet,0.5491,1152,4526
+2026-05-01,Vitamin C,South Asia,443.33,31,13743,Prophet,0.5491,1059,4162
+2026-06-01,Vitamin C,South Asia,395.83,30,11875,Prophet,0.5491,946,3717
+2026-07-01,Vitamin C,South Asia,333.46,31,10337,Prophet,0.5491,797,3131
+2026-08-01,Vitamin C,South Asia,267.19,31,8283,Prophet,0.5491,638,2508
+2026-09-01,Vitamin C,South Asia,237.24,30,7117,Prophet,0.5491,567,2228
+2026-10-01,Vitamin C,South Asia,256.37,31,7948,Prophet,0.5491,613,2408
+2026-11-01,Vitamin C,South Asia,307.28,30,9219,Prophet,0.5491,734,2885
+2026-12-01,Vitamin C,South Asia,370.63,31,11489,Prophet,0.5491,886,3480

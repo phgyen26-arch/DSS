@@ -1,0 +1,5 @@
+﻿Mô hình,WAPE 2024 (%),WAPE 2025 (%)
+Baseline,8.71,8.75
+Holt-Winters,11.52,10.09
+SARIMA,13.55,10.56
+Prophet,9.82,9.44

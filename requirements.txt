@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+openpyxl
+statsmodels
+prophet
+flask
+ipykernel
